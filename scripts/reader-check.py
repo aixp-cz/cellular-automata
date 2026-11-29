@@ -28,6 +28,24 @@ with sync_playwright() as p:
     page.wait_for_timeout(1200)
     expect(page.locator('[data-ring-time]')).to_have_text('0')
     record('complete guide, six demonstrations, no autoplay with reduced motion')
+    inset = page.locator('#souvislosti')
+    assert inset.get_attribute('open') is None
+    inset.locator('summary').focus()
+    page.keyboard.press('Enter')
+    expect(inset.locator('.context-body')).to_be_visible()
+    expect(inset).to_contain_text('Jednorozměrný neznamená lineární')
+    expect(inset).to_contain_text('Conwayovu hru Life')
+    inset.screenshot(path=str(OUT/'reader-background.png'))
+    page.keyboard.press('Enter')
+    assert inset.get_attribute('open') is None
+    record('native background disclosure opens and closes from the keyboard')
+    expect(page.locator('#kruh-a-zapis svg')).to_have_count(2)
+    expect(page.locator('#kruh-a-zapis .is-lit')).to_have_count(2)
+    expect(page.locator('.notation-reading strong')).to_have_text('0 0 1 0 0')
+    expect(page.locator('.notation-conclusion')).to_contain_text('levý soused první lampičky je pátá')
+    page.locator('#kruh-a-zapis').screenshot(path=str(OUT/'reader-ring-notation.png'))
+    record('ring diagram maps the same 00100 state to a row with wraparound neighbors')
+    page.evaluate('scrollTo(0,0)')
     page.screenshot(path=str(OUT/'reader-desktop.png'))
     page.locator('[data-step=ring]').click()
     expect(page.locator('[data-ring-state]')).to_have_text('01010')
@@ -92,13 +110,19 @@ with sync_playwright() as p:
     for width in [320,390,680,768,1000,1440]:
         page.set_viewport_size(dict(width=width,height=1000))
         assert page.evaluate('document.documentElement.scrollWidth <= innerWidth'), width
+        assert page.locator('#kruh-a-zapis').evaluate('e=>e.scrollWidth<=e.clientWidth+1'), width
         for demo in page.locator('.demo').all():
             assert demo.evaluate('e=>e.scrollWidth<=e.clientWidth+1'), (width,demo.get_attribute('id'))
     record('responsive reading and figures without clipping', widths=[320,390,680,768,1000,1440])
     page.set_viewport_size(dict(width=390,height=844))
+    page.evaluate('document.activeElement.blur()')
     page.evaluate('scrollTo(0,0)')
     page.screenshot(path=str(OUT/'reader-mobile.png'))
     page.locator('#ukazka-ring').screenshot(path=str(OUT/'reader-mobile-ring.png'))
+    # Fit the tall stacked figure in the viewport when capturing it. A negative
+    # element crop can otherwise include the off-screen keyboard skip link.
+    page.set_viewport_size(dict(width=390,height=1600))
+    page.locator('#kruh-a-zapis').screenshot(path=str(OUT/'reader-mobile-notation.png'))
     for file in ['math','codes','prior','horizon','report','evidence','journal','plan','readme']:
         page.goto((ROOT/(file+'.html')).as_uri())
         expect(page.locator('article')).to_be_visible()
@@ -130,6 +154,9 @@ with sync_playwright() as p:
     expect(page.locator('.demo svg')).to_have_count(4)
     expect(page.locator('.nojs-note')).to_have_count(6)
     expect(page.locator('[data-step=ring]')).to_be_disabled()
+    page.locator('#souvislosti summary').click()
+    expect(page.locator('#souvislosti .context-body')).to_be_visible()
+    expect(page.locator('#kruh-a-zapis svg')).to_have_count(2)
     assert page.locator('a[href="math.html"]').count() > 0
     record('complete text, diagrams, appendix links and clear controls without JavaScript')
     static.close()

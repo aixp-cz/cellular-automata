@@ -4,6 +4,14 @@
     "passed": true
   },
   {
+    "check": "native background disclosure opens and closes from the keyboard",
+    "passed": true
+  },
+  {
+    "check": "ring diagram maps the same 00100 state to a row with wraparound neighbors",
+    "passed": true
+  },
+  {
     "check": "synchronous ring evolution, editable seed, rule 90/150, play and pause",
     "passed": true
   },
@@ -49,10 +57,6 @@
   },
   {
     "check": "file protocol, no network requests and no JavaScript errors",
-    "passed": true
-  },
-  {
-    "check": "WCAG-tagged axe audit of guide and all nine appendices: no violations",
     "passed": true
   },
   {

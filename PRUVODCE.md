@@ -1,5 +1,19 @@
 # Jak si jednoduchý svět pamatuje minulost
 
+### Kam to patří: buněčné automaty, Life a náš kruh
+
+**Buněčný automat je svět poskládaný z jednoduchých buněk.** Každá má svůj stav, třeba svítí/nesvítí, a podle stejného místního pravidla ho mění podle sebe a svého okolí. V modelech tohoto průvodce se všechny buňky aktualizují současně, jako při společném tiknutí hodin. Teorie buněčných automatů zkoumá, jaké chování z takových jednoduchých pravidel vzniká: pravidelné vzory, pohyb, složité struktury, ale také uchování a ztrátu informace.
+
+**Možná znáte Conwayovu hru Life (Hra života).** Je to buněčný automat na čtvercové ploše. Každý čtvereček je živý nebo mrtvý a sleduje osm sousedních čtverečků. Živý přežije se dvěma nebo třemi živými sousedy; mrtvý ožije právě se třemi. Ostatní případy vedou k mrtvé buňce. Člověk vybere počátek a další generace už vznikají samy. Naše lampičky patří do stejné rodiny modelů, ale místo celé plochy tvoří jedinou řadu.
+
+**Jednorozměrný neznamená lineární.** Jednorozměrný popisuje prostor: buňky jsou za sebou jako korálky na niti. Lineární popisuje pravidlo: u zdejších nul a jedniček znamená, že se dva překryté počátky dají sloučit pomocí XOR, vyvíjet zvlášť a jejich výsledky zase sloučit pomocí XOR. V místech, kde se sejdou dvě jedničky, se navzájem zruší. Taková jsou pravidla 90 a 150, která zde podrobně rozebereme. Life takovým lineárním XOR pravidlem není. V laboratoři najdete i jiná, nelineární pravidla.
+
+**Kruhový automat je konečná řada se spojenými konci.** Poslední buňka sousedí s první; odborně jde o periodické okraje. Kruh tedy zůstává jednorozměrný: pohybujeme se po jediné uzavřené cestě, nikoli po ploše uvnitř kruhu. Zápis do řádku pouze přestřihne obrázek. Sousedství se tím nemění. I toto je součást volby modelu: nekonečná řada nebo řada s pevnými konci může mít jiné výsledky.
+
+**Zde zkoumáme elementární pravidla:** dva stavy buňky a rozhodování podle trojice levý soused – buňka sama – pravý soused. Takových předpisů je 256. Nejde o výzkum všech buněčných automatů ani o rozbor hry Life; malý konečný kruh nám dovoluje projít všechny jeho možné počátky a přesně zjistit, co si pamatuje.
+
+Další orientace: [buněčné automaty, Life a periodické okraje v dokumentaci Wolfram](https://reference.wolfram.com/language/ref/CellularAutomaton.html). Lineárnost pravidel 90/150 zde navíc ověřuje vlastní simulátor a nezávislá algebra; podrobnosti jsou v [matematické příloze](MATH.md).
+
 ## Dokonale ostrá fotografie nemusí prozradit všechno
 
 Představte si, že dostanete fotografii místnosti plné lampiček. U každé je naprosto přesně vidět, zda svítí. Znáte i zařízení, které je ovládá. Máte jeho úplný návod a víte, kolikrát od začátku pracovalo.

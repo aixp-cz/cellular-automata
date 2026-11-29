@@ -103,3 +103,10 @@ Původních 47 numerických testů se nemění; spolu s rendererem a třemi inte
 Server nyní obsluhuje všechny veřejné stránky a vědecké přílohy, ale stále jen na loopbacku a podle omezeného seznamu cest. Samostatná kontrola ověřuje dostupnost 25 veřejných cest, odmítnutí šesti soukromých či neplatných cest a chování HEAD/POST. Archivovací skript ověřuje hash každé HTML stránky a sám obnovuje SHA-256 archivu. Podrobné protokoly jsou v EVIDENCE.md. Nic nebylo publikováno.
 
 Čisté rozbalení navíc odhalilo starý odkaz reportu na samotný ZIP: archiv samozřejmě nemůže obsahovat vlastní kopii. Odkaz byl změněn na textový název, aby všechny HTML odkazy fungovaly i v rozbaleném balíku.
+
+
+## Doplnění souvislostí a zápisu kruhu — 29. listopadu 2026
+
+Na požadavek uživatele přidán před hlavní výklad nativní rozbalovací box se základní orientací: buněčné automaty, Life, jednorozměrnost, lineární XOR pravidla a periodické okraje. Zdroj zůstává v PRUVODCE.md; při sestavení se první vsuvka převede na details/summary bez JavaScriptu. Zvlášť je vysvětleno, že jednorozměrnost popisuje prostor, zatímco lineárnost pravidlo. Definice a periodické okraje porovnány s oficiální dokumentací Wolfram.
+
+Nová statická vektorová ilustrace u prvního příkladu ukazuje tentýž počátek 00100 dvěma způsoby: skutečné lampičky v kruhu a rozvinutý řádek. Má legendu světlo → 1 / zhasnuto → 0, značku pomyslného střihu mezi pátou a první, stejné číslování obou obrázků a výslovnou spojnici přes okraje. Poznámka odděluje prostorovou spojnici od další buňky nebo časového kroku. Box i obrázek jsou dostupné bez JavaScriptu; browser kontrola pokrývá také klávesnici a mobilní šířky.
