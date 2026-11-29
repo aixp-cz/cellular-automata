@@ -1,0 +1,88 @@
+[
+  {
+    "check": "file:// offline load and complementary pasts",
+    "passed": true
+  },
+  {
+    "check": "one original bit unlocks the full past",
+    "passed": true
+  },
+  {
+    "check": "power-of-two total erasure",
+    "passed": true
+  },
+  {
+    "check": "rule 150 preserves every input on length 16",
+    "passed": true
+  },
+  {
+    "check": "nonlinear fractional ensemble entropy",
+    "passed": true
+  },
+  {
+    "check": "six bits remain with no recoverable pair: minimum order four",
+    "passed": true
+  },
+  {
+    "check": "late memory survives only in questions of order eight",
+    "passed": true
+  },
+  {
+    "check": "traffic world preserves exactly one global parity question",
+    "passed": true
+  },
+  {
+    "check": "time slider works from the keyboard and handles time zero",
+    "passed": true
+  },
+  {
+    "check": "invalid rule is explained and recoverable",
+    "passed": true
+  },
+  {
+    "check": "atlas roving focus and keyboard activation",
+    "passed": true
+  },
+  {
+    "check": "responsive page has no horizontal overflow",
+    "passed": true,
+    "width": 320
+  },
+  {
+    "check": "responsive page has no horizontal overflow",
+    "passed": true,
+    "width": 390
+  },
+  {
+    "check": "responsive page has no horizontal overflow",
+    "passed": true,
+    "width": 680
+  },
+  {
+    "check": "responsive page has no horizontal overflow",
+    "passed": true,
+    "width": 768
+  },
+  {
+    "check": "responsive page has no horizontal overflow",
+    "passed": true,
+    "width": 1000
+  },
+  {
+    "check": "responsive page has no horizontal overflow",
+    "passed": true,
+    "width": 1440
+  },
+  {
+    "check": "no page errors and no network requests",
+    "passed": true,
+    "requests": [
+      "file:///D:/servers/tools/MyAgent/lab.html",
+      "blob:null/edc5e85d-9225-4a85-8a84-576520d74aa9"
+    ]
+  },
+  {
+    "check": "uncached world never displays stale numerical results",
+    "passed": true
+  }
+]

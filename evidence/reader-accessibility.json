@@ -1,0 +1,112 @@
+{
+  "index": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 49
+      }
+    ],
+    "passes": 33
+  },
+  "math": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 27
+  },
+  "codes": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 21
+  },
+  "prior": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 27
+  },
+  "horizon": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 26
+  },
+  "report": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 21
+  },
+  "evidence": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 21
+  },
+  "journal": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 20
+  },
+  "plan": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 20
+  },
+  "readme": {
+    "version": "4.14.1",
+    "violations": [],
+    "incomplete": [
+      {
+        "id": "color-contrast",
+        "nodes": 1
+      }
+    ],
+    "passes": 26
+  }
+}

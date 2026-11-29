@@ -1,0 +1,50 @@
+{
+  "method": "WCAG relative-luminance formula on specified colors; not a rendered-pixel or full accessibility audit",
+  "source": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum.html",
+  "pairs": [
+    {
+      "name": "muted/paper",
+      "foreground": "#576b69",
+      "background": "#f4f1e9",
+      "ratio": 5.011806323164967
+    },
+    {
+      "name": "muted/panel",
+      "foreground": "#576b69",
+      "background": "#fdfbf6",
+      "ratio": 5.469954835235184
+    },
+    {
+      "name": "muted/wash",
+      "foreground": "#576b69",
+      "background": "#e5ebe2",
+      "ratio": 4.66370923801927
+    },
+    {
+      "name": "accent/paper",
+      "foreground": "#ae4228",
+      "background": "#f4f1e9",
+      "ratio": 5.154328994718705
+    },
+    {
+      "name": "blue/paper",
+      "foreground": "#27676c",
+      "background": "#f4f1e9",
+      "ratio": 5.737250708041111
+    },
+    {
+      "name": "ink/paper",
+      "foreground": "#172c2d",
+      "background": "#f4f1e9",
+      "ratio": 12.969062861038854
+    }
+  ],
+  "minimumAtlasContrast": 4.613748574100769,
+  "unresolvedSvgText": {
+    "foreground": "#576b69",
+    "background": "#fdfbf6",
+    "ratio": 5.469954835235184,
+    "assumption": "Entropy and relation SVGs are drawn on the panel background from web/style.css"
+  },
+  "decorativeMark": "The aria-hidden mark was classified by axe as non-text content; it carries no unique information."
+}

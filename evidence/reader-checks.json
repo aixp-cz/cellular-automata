@@ -1,0 +1,62 @@
+[
+  {
+    "check": "complete guide, six demonstrations, no autoplay with reduced motion",
+    "passed": true
+  },
+  {
+    "check": "synchronous ring evolution, editable seed, rule 90/150, play and pause",
+    "passed": true
+  },
+  {
+    "check": "animation stops when its figure leaves the viewport",
+    "passed": true
+  },
+  {
+    "check": "binary rule decoder distinguishes triplets 110 and 111",
+    "passed": true
+  },
+  {
+    "check": "16 versus 17 cells, exact memory after eight steps",
+    "passed": true
+  },
+  {
+    "check": "actual exhaustive past selection with one known bit",
+    "passed": true
+  },
+  {
+    "check": "question order grows from four to eight cells and finally vanishes",
+    "passed": true
+  },
+  {
+    "check": "weighted prior curve and keyboard slider",
+    "passed": true
+  },
+  {
+    "check": "responsive reading and figures without clipping",
+    "passed": true,
+    "widths": [
+      320,
+      390,
+      680,
+      768,
+      1000,
+      1440
+    ]
+  },
+  {
+    "check": "nine readable HTML appendices and return navigation",
+    "passed": true
+  },
+  {
+    "check": "file protocol, no network requests and no JavaScript errors",
+    "passed": true
+  },
+  {
+    "check": "WCAG-tagged axe audit of guide and all nine appendices: no violations",
+    "passed": true
+  },
+  {
+    "check": "complete text, diagrams, appendix links and clear controls without JavaScript",
+    "passed": true
+  }
+]

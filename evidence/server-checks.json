@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "url": "/",
+      "status": 200
+    },
+    {
+      "url": "/lab.html",
+      "status": 200
+    },
+    {
+      "url": "/index.html",
+      "status": 200
+    },
+    {
+      "url": "/PRUVODCE.md",
+      "status": 200
+    },
+    {
+      "url": "/math.html",
+      "status": 200
+    },
+    {
+      "url": "/MATH.md",
+      "status": 200
+    },
+    {
+      "url": "/codes.html",
+      "status": 200
+    },
+    {
+      "url": "/CODES.md",
+      "status": 200
+    },
+    {
+      "url": "/prior.html",
+      "status": 200
+    },
+    {
+      "url": "/PRIOR.md",
+      "status": 200
+    },
+    {
+      "url": "/horizon.html",
+      "status": 200
+    },
+    {
+      "url": "/HORIZON.md",
+      "status": 200
+    },
+    {
+      "url": "/report.html",
+      "status": 200
+    },
+    {
+      "url": "/REPORT.md",
+      "status": 200
+    },
+    {
+      "url": "/evidence.html",
+      "status": 200
+    },
+    {
+      "url": "/EVIDENCE.md",
+      "status": 200
+    },
+    {
+      "url": "/journal.html",
+      "status": 200
+    },
+    {
+      "url": "/JOURNAL.md",
+      "status": 200
+    },
+    {
+      "url": "/plan.html",
+      "status": 200
+    },
+    {
+      "url": "/PLAN.md",
+      "status": 200
+    },
+    {
+      "url": "/readme.html",
+      "status": 200
+    },
+    {
+      "url": "/README.md",
+      "status": 200
+    },
+    {
+      "url": "/data/manifest.json",
+      "status": 200
+    },
+    {
+      "url": "/data/measurements.csv",
+      "status": 200
+    },
+    {
+      "url": "/evidence/prior-sensitivity.png",
+      "status": 200
+    },
+    {
+      "url": "/ABOUT_ME.md",
+      "status": 404
+    },
+    {
+      "url": "/.git/config",
+      "status": 404
+    },
+    {
+      "url": "/src/core.cjs",
+      "status": 404
+    },
+    {
+      "url": "/web/reader.js",
+      "status": 404
+    },
+    {
+      "url": "/%2e%2e/ABOUT_ME.md",
+      "status": 404
+    },
+    {
+      "url": "/unknown.html",
+      "status": 404
+    }
+  ],
+  "head": true,
+  "postDenied": true
+}

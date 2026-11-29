@@ -1,0 +1,1018 @@
+{
+  "rule": 90,
+  "n": 17,
+  "t": 8,
+  "source": "independent Bernoulli(p) initial cells",
+  "points": [
+    {
+      "n": 17,
+      "p": 0,
+      "initialEntropy": 0,
+      "currentEntropy": 0,
+      "pastUncertainty": 0,
+      "firstBitInformation": 0,
+      "mapAccuracy": 1,
+      "normalization": 1
+    },
+    {
+      "n": 17,
+      "p": 0.01,
+      "initialEntropy": 1.37348331023049,
+      "currentEntropy": 1.3734833102287145,
+      "pastUncertainty": 1.8514171713173532e-13,
+      "firstBitInformation": 0.08079313589572604,
+      "mapAccuracy": 1,
+      "normalization": 0.9999999999990882
+    },
+    {
+      "n": 17,
+      "p": 0.02,
+      "initialEntropy": 2.4044892232109514,
+      "currentEntropy": 2.404489223134859,
+      "pastUncertainty": 7.811590839859183e-11,
+      "firstBitInformation": 0.14144054246370477,
+      "mapAccuracy": 0.999999999989206,
+      "normalization": 0.9999999999989998
+    },
+    {
+      "n": 17,
+      "p": 0.03,
+      "initialEntropy": 3.304661583136795,
+      "currentEntropy": 3.304661580553372,
+      "pastUncertainty": 2.5879351710534313e-9,
+      "firstBitInformation": 0.19439185524364103,
+      "mapAccuracy": 0.9999999996162051,
+      "normalization": 0.9999999999997944
+    },
+    {
+      "n": 17,
+      "p": 0.04,
+      "initialEntropy": 4.118967214401052,
+      "currentEntropy": 4.118967184128864,
+      "pastUncertainty": 3.0277528076728906e-8,
+      "firstBitInformation": 0.24229215880488672,
+      "mapAccuracy": 0.9999999952462509,
+      "normalization": 0.9999999999992011
+    },
+    {
+      "n": 17,
+      "p": 0.05,
+      "initialEntropy": 4.868748270971256,
+      "currentEntropy": 4.868748070685042,
+      "pastUncertainty": 2.0028787497305935e-7,
+      "firstBitInformation": 0.2863967568280813,
+      "mapAccuracy": 0.9999999671294011,
+      "normalization": 0.9999999999986181
+    },
+    {
+      "n": 17,
+      "p": 0.06,
+      "initialEntropy": 5.566563625626096,
+      "currentEntropy": 5.566562701926608,
+      "pastUncertainty": 9.237072457849007e-7,
+      "firstBitInformation": 0.32744399544723046,
+      "mapAccuracy": 0.9999998427164427,
+      "normalization": 0.9999999999996687
+    },
+    {
+      "n": 17,
+      "p": 0.07,
+      "initialEntropy": 6.220702065303796,
+      "currentEntropy": 6.22069874440186,
+      "pastUncertainty": 0.0000033209058385100456,
+      "firstBitInformation": 0.36592032999438484,
+      "mapAccuracy": 0.9999994163529701,
+      "normalization": 1.000000000001694
+    },
+    {
+      "n": 17,
+      "p": 0.08,
+      "initialEntropy": 6.837046233438637,
+      "currentEntropy": 6.837036285066287,
+      "pastUncertainty": 0.000009948352200731065,
+      "firstBitInformation": 0.4021692418500722,
+      "mapAccuracy": 0.9999982022249704,
+      "normalization": 1.0000000000011757
+    },
+    {
+      "n": 17,
+      "p": 0.09,
+      "initialEntropy": 7.419986890089749,
+      "currentEntropy": 7.41996096818757,
+      "pastUncertainty": 0.000025921889178943252,
+      "firstBitInformation": 0.436443895174924,
+      "mapAccuracy": 0.9999951974623867,
+      "normalization": 1.0000000000006517
+    },
+    {
+      "n": 17,
+      "p": 0.1,
+      "initialEntropy": 7.972925091017781,
+      "currentEntropy": 7.972864594865585,
+      "pastUncertainty": 0.000060496154429766695,
+      "firstBitInformation": 0.4689350974348513,
+      "mapAccuracy": 0.9999885355625869,
+      "normalization": 1.0000000000010083
+    },
+    {
+      "n": 17,
+      "p": 0.11,
+      "initialEntropy": 8.498571288796976,
+      "currentEntropy": 8.498442165649232,
+      "pastUncertainty": 0.00012912314457046379,
+      "firstBitInformation": 0.4997868350199575,
+      "mapAccuracy": 0.999975016771682,
+      "normalization": 1.0000000000002702
+    },
+    {
+      "n": 17,
+      "p": 0.12,
+      "initialEntropy": 8.999134709885194,
+      "currentEntropy": 8.998878741085537,
+      "pastUncertainty": 0.00025596877355663436,
+      "firstBitInformation": 0.5291048965138079,
+      "mapAccuracy": 0.9999495106172716,
+      "normalization": 1.0000000000032945
+    },
+    {
+      "n": 17,
+      "p": 0.13,
+      "initialEntropy": 9.476449145475813,
+      "currentEntropy": 9.475972326698452,
+      "pastUncertainty": 0.0004768188081386359,
+      "firstBitInformation": 0.5569613662198508,
+      "mapAccuracy": 0.9999042361353198,
+      "normalization": 0.9999999999978821
+    },
+    {
+      "n": 17,
+      "p": 0.14,
+      "initialEntropy": 9.93205979792855,
+      "currentEntropy": 9.931217539190408,
+      "pastUncertainty": 0.0008422587579798459,
+      "firstBitInformation": 0.5833965528848757,
+      "mapAccuracy": 0.9998279359287445,
+      "normalization": 0.9999999999985792
+    },
+    {
+      "n": 17,
+      "p": 0.15,
+      "initialEntropy": 10.367285180178806,
+      "currentEntropy": 10.36586421045217,
+      "pastUncertainty": 0.0014209697230313178,
+      "firstBitInformation": 0.6084193349933682,
+      "mapAccuracy": 0.9997049709901179,
+      "normalization": 1.0000000000008944
+    },
+    {
+      "n": 17,
+      "p": 0.16,
+      "initialEntropy": 10.783262428889625,
+      "currentEntropy": 10.780959482052806,
+      "pastUncertainty": 0.0023029468475413463,
+      "firstBitInformation": 0.6320066077930266,
+      "mapAccuracy": 0.9995143724919117,
+      "normalization": 0.9999999999987343
+    },
+    {
+      "n": 17,
+      "p": 0.17,
+      "initialEntropy": 11.180981238651732,
+      "currentEntropy": 11.17737881742351,
+      "pastUncertainty": 0.003602421222678089,
+      "firstBitInformation": 0.6541023575215369,
+      "mapAccuracy": 0.9992288947249545,
+      "normalization": 1.000000000000486
+    },
+    {
+      "n": 17,
+      "p": 0.18,
+      "initialEntropy": 11.561309777380757,
+      "currentEntropy": 11.555849525958994,
+      "pastUncertainty": 0.0054602514350296505,
+      "firstBitInformation": 0.6746167942932416,
+      "mapAccuracy": 0.9988141190029837,
+      "normalization": 0.9999999999981124
+    },
+    {
+      "n": 17,
+      "p": 0.19,
+      "initialEntropy": 11.925014818026256,
+      "currentEntropy": 11.91696926963112,
+      "pastUncertainty": 0.008045548387561198,
+      "firstBitInformation": 0.6934259114963341,
+      "mapAccuracy": 0.9982276613239437,
+      "normalization": 1.000000000001322
+    },
+    {
+      "n": 17,
+      "p": 0.2,
+      "initialEntropy": 12.27277761308516,
+      "currentEntropy": 12.261221306311104,
+      "pastUncertainty": 0.011556306766474662,
+      "firstBitInformation": 0.7103717881208758,
+      "mapAccuracy": 0.9974185371620706,
+      "normalization": 1.0000000000006621
+    },
+    {
+      "n": 17,
+      "p": 0.21,
+      "initialEntropy": 12.605206578831652,
+      "currentEntropy": 12.588987740617865,
+      "pastUncertainty": 0.016218838216296425,
+      "firstBitInformation": 0.7252639017149751,
+      "mapAccuracy": 0.9963267342097097,
+      "normalization": 0.9999999999996556
+    },
+    {
+      "n": 17,
+      "p": 0.22,
+      "initialEntropy": 12.922847550353417,
+      "currentEntropy": 12.90056171634786,
+      "pastUncertainty": 0.022285834008874607,
+      "firstBitInformation": 0.7378816689530994,
+      "mapAccuracy": 0.9948830390393713,
+      "normalization": 0.9999999999991439
+    },
+    {
+      "n": 17,
+      "p": 0.23,
+      "initialEntropy": 13.226192160291141,
+      "currentEntropy": 13.196159232902996,
+      "pastUncertainty": 0.03003292738341115,
+      "firstBitInformation": 0.7479783761631527,
+      "mapAccuracy": 0.9930091562660214,
+      "normalization": 0.9999999999997374
+    },
+    {
+      "n": 17,
+      "p": 0.24,
+      "initialEntropy": 13.515684749536879,
+      "currentEntropy": 13.47593107345068,
+      "pastUncertainty": 0.03975367607346058,
+      "firstBitInformation": 0.7552866033110047,
+      "mapAccuracy": 0.9906181492650924,
+      "normalization": 1.0000000000008114
+    },
+    {
+      "n": 17,
+      "p": 0.25,
+      "initialEntropy": 13.791728115805258,
+      "currentEntropy": 13.73997517395261,
+      "pastUncertainty": 0.05175294184327228,
+      "firstBitInformation": 0.7595251826158708,
+      "mapAccuracy": 0.9876152205979452,
+      "normalization": 1
+    },
+    {
+      "n": 17,
+      "p": 0.26,
+      "initialEntropy": 14.054688332374504,
+      "currentEntropy": 13.988349628380837,
+      "pastUncertainty": 0.06633870399059785,
+      "firstBitInformation": 0.7604076685019099,
+      "mapAccuracy": 0.983898837951446,
+      "normalization": 0.999999999999649
+    },
+    {
+      "n": 17,
+      "p": 0.27,
+      "initialEntropy": 14.304898815538987,
+      "currentEntropy": 14.221086409986361,
+      "pastUncertainty": 0.08381240555125254,
+      "firstBitInformation": 0.7576522306569263,
+      "mapAccuracy": 0.9793621986733286,
+      "normalization": 1.0000000000003606
+    },
+    {
+      "n": 17,
+      "p": 0.28,
+      "initialEntropy": 14.54266377952222,
+      "currentEntropy": 14.438205787302081,
+      "pastUncertainty": 0.10445799219948265,
+      "firstBitInformation": 0.7509928183605952,
+      "mapAccuracy": 0.9738950129128318,
+      "normalization": 1.0000000000020857
+    },
+    {
+      "n": 17,
+      "p": 0.29,
+      "initialEntropy": 14.768261187769877,
+      "currentEntropy": 14.639731325169533,
+      "pastUncertainty": 0.12852986260643623,
+      "firstBitInformation": 0.7401913837329868,
+      "mapAccuracy": 0.967385572879742,
+      "normalization": 1.0000000000007048
+    },
+    {
+      "n": 17,
+      "p": 0.3,
+      "initialEntropy": 14.981945286921777,
+      "currentEntropy": 14.825705283455667,
+      "pastUncertainty": 0.1562400035128318,
+      "firstBitInformation": 0.7250508957178833,
+      "mapAccuracy": 0.9597230639470047,
+      "normalization": 0.9999999999974221
+    },
+    {
+      "n": 17,
+      "p": 0.31,
+      "initialEntropy": 15.183948792423566,
+      "currentEntropy": 14.996204160753798,
+      "pastUncertainty": 0.1877446316253551,
+      "firstBitInformation": 0.7054288267524649,
+      "mapAccuracy": 0.9508000630393619,
+      "normalization": 1.000000000002186
+    },
+    {
+      "n": 17,
+      "p": 0.32,
+      "initialEntropy": 15.374484781316395,
+      "currentEntropy": 15.151354074593684,
+      "pastUncertainty": 0.22313070670086313,
+      "firstBitInformation": 0.6812507510235727,
+      "mapAccuracy": 0.9405151609273378,
+      "normalization": 1.0000000000012705
+    },
+    {
+      "n": 17,
+      "p": 0.33,
+      "initialEntropy": 15.553748337255369,
+      "currentEntropy": 15.291345621827311,
+      "pastUncertainty": 0.2624027154260724,
+      "firstBitInformation": 0.6525236573535567,
+      "mapAccuracy": 0.9287756383872269,
+      "normalization": 0.9999999999989899
+    },
+    {
+      "n": 17,
+      "p": 0.34,
+      "initialEntropy": 15.721917984541511,
+      "currentEntropy": 15.416447830187924,
+      "pastUncertainty": 0.3054701543792066,
+      "firstBitInformation": 0.6193485505939926,
+      "mapAccuracy": 0.9155001217615818,
+      "normalization": 0.9999999999985938
+    },
+    {
+      "n": 17,
+      "p": 0.35,
+      "initialEntropy": 15.879156941383346,
+      "currentEntropy": 15.527020777885678,
+      "pastUncertainty": 0.35213616348612475,
+      "firstBitInformation": 0.5819318918894132,
+      "mapAccuracy": 0.9006211413274917,
+      "normalization": 1.00000000000094
+    },
+    {
+      "n": 17,
+      "p": 0.36,
+      "initialEntropy": 16.025614217343367,
+      "currentEntropy": 15.623526436056178,
+      "pastUncertainty": 0.40208778132925066,
+      "firstBitInformation": 0.5405954079261786,
+      "mapAccuracy": 0.8840875162599858,
+      "normalization": 0.9999999999981591
+    },
+    {
+      "n": 17,
+      "p": 0.37,
+      "initialEntropy": 16.16142557568012,
+      "currentEntropy": 15.706537261868997,
+      "pastUncertainty": 0.454888313792598,
+      "firstBitInformation": 0.4957837788943271,
+      "mapAccuracy": 0.8658664928394634,
+      "normalization": 1.0000000000004663
+    },
+    {
+      "n": 17,
+      "p": 0.38,
+      "initialEntropy": 16.28671437784709,
+      "currentEntropy": 15.776742044827788,
+      "pastUncertainty": 0.5099723330403928,
+      "firstBitInformation": 0.4480696891859999,
+      "mapAccuracy": 0.845945567787816,
+      "normalization": 0.9999999999992842
+    },
+    {
+      "n": 17,
+      "p": 0.39,
+      "initialEntropy": 16.40159232458648,
+      "currentEntropy": 15.834948463270333,
+      "pastUncertainty": 0.566643861321467,
+      "firstBitInformation": 0.39815568718286964,
+      "mapAccuracy": 0.8243339358483927,
+      "normalization": 0.9999999999999833
+    },
+    {
+      "n": 17,
+      "p": 0.4,
+      "initialEntropy": 16.506160105729364,
+      "currentEntropy": 15.882081752752597,
+      "pastUncertainty": 0.62407835297467,
+      "firstBitInformation": 0.3468722414799015,
+      "mapAccuracy": 0.801063510324444,
+      "normalization": 1.0000000000001044
+    },
+    {
+      "n": 17,
+      "p": 0.41,
+      "initialEntropy": 16.600507968883008,
+      "currentEntropy": 15.919178790386342,
+      "pastUncertainty": 0.6813291785016774,
+      "firstBitInformation": 0.2951712902564062,
+      "mapAccuracy": 0.7761894760400206,
+      "normalization": 1.0000000000001281
+    },
+    {
+      "n": 17,
+      "p": 0.42,
+      "initialEntropy": 16.68471621557211,
+      "currentEntropy": 15.947376767167492,
+      "pastUncertainty": 0.7373394483892134,
+      "firstBitInformation": 0.24411444664471826,
+      "mapAccuracy": 0.7497903467569297,
+      "normalization": 1.0000000000010827
+    },
+    {
+      "n": 17,
+      "p": 0.43,
+      "initialEntropy": 16.758855632041634,
+      "currentEntropy": 15.967895434366072,
+      "pastUncertainty": 0.7909601977116109,
+      "firstBitInformation": 0.1948548394676929,
+      "mapAccuracy": 0.7219675122476437,
+      "normalization": 0.9999999999978618
+    },
+    {
+      "n": 17,
+      "p": 0.44,
+      "initialEntropy": 16.822987860774944,
+      "currentEntropy": 15.982011684875742,
+      "pastUncertainty": 0.8409761759032142,
+      "firstBitInformation": 0.14861134531876152,
+      "mapAccuracy": 0.6928442741446661,
+      "normalization": 0.9999999999997485
+    },
+    {
+      "n": 17,
+      "p": 0.45,
+      "initialEntropy": 16.877165717792742,
+      "currentEntropy": 15.99102502161674,
+      "pastUncertainty": 0.8861406961557454,
+      "firstBitInformation": 0.10663375783262208,
+      "mapAccuracy": 0.6625643836859857,
+      "normalization": 1.0000000000005502
+    },
+    {
+      "n": 17,
+      "p": 0.46,
+      "initialEntropy": 16.921433459943838,
+      "currentEntropy": 15.996212415853078,
+      "pastUncertainty": 0.9252210440816923,
+      "firstBitInformation": 0.07015739473957927,
+      "mapAccuracy": 0.6312901081432516,
+      "normalization": 0.9999999999999374
+    },
+    {
+      "n": 17,
+      "p": 0.47,
+      "initialEntropy": 16.955827005651575,
+      "currentEntropy": 15.998771517859044,
+      "pastUncertainty": 0.9570554878110734,
+      "firstBitInformation": 0.0403461007585626,
+      "mapAccuracy": 0.599199865811001,
+      "normalization": 0.9999999999997579
+    },
+    {
+      "n": 17,
+      "p": 0.48,
+      "initialEntropy": 16.98037411191843,
+      "currentEntropy": 15.999752757275546,
+      "pastUncertainty": 0.9806213546734374,
+      "firstBitInformation": 0.018224181321870425,
+      "mapAccuracy": 0.5664854813896867,
+      "normalization": 0.9999999999983855
+    },
+    {
+      "n": 17,
+      "p": 0.49,
+      "initialEntropy": 16.995094509797767,
+      "currentEntropy": 15.99998436580103,
+      "pastUncertainty": 0.9951101440059611,
+      "firstBitInformation": 0.004601297746784194,
+      "mapAccuracy": 0.5333491241343994,
+      "normalization": 0.9999999999989563
+    },
+    {
+      "n": 17,
+      "p": 0.5,
+      "initialEntropy": 17,
+      "currentEntropy": 16,
+      "pastUncertainty": 1,
+      "firstBitInformation": 0,
+      "mapAccuracy": 0.5,
+      "normalization": 1
+    },
+    {
+      "n": 17,
+      "p": 0.51,
+      "initialEntropy": 16.995094509797767,
+      "currentEntropy": 15.999984365801032,
+      "pastUncertainty": 0.9951101440064157,
+      "firstBitInformation": 0.004601297746783084,
+      "mapAccuracy": 0.5333491241343997,
+      "normalization": 0.999999999998944
+    },
+    {
+      "n": 17,
+      "p": 0.52,
+      "initialEntropy": 16.98037411191843,
+      "currentEntropy": 15.999752757274669,
+      "pastUncertainty": 0.9806213546729055,
+      "firstBitInformation": 0.018224181322023858,
+      "mapAccuracy": 0.5664854813896022,
+      "normalization": 0.9999999999988224
+    },
+    {
+      "n": 17,
+      "p": 0.53,
+      "initialEntropy": 16.955827005651575,
+      "currentEntropy": 15.998771517834646,
+      "pastUncertainty": 0.9570554878088631,
+      "firstBitInformation": 0.040346100758695935,
+      "mapAccuracy": 0.5991998658107479,
+      "normalization": 1.0000000000003897
+    },
+    {
+      "n": 17,
+      "p": 0.54,
+      "initialEntropy": 16.921433459943838,
+      "currentEntropy": 15.996212415862319,
+      "pastUncertainty": 0.9252210440815287,
+      "firstBitInformation": 0.07015739473951221,
+      "mapAccuracy": 0.6312901081433778,
+      "normalization": 0.9999999999995562
+    },
+    {
+      "n": 17,
+      "p": 0.55,
+      "initialEntropy": 16.877165717792742,
+      "currentEntropy": 15.9910250216241,
+      "pastUncertainty": 0.8861406961554447,
+      "firstBitInformation": 0.10663375783242379,
+      "mapAccuracy": 0.6625643836867771,
+      "normalization": 0.9999999999999392
+    },
+    {
+      "n": 17,
+      "p": 0.56,
+      "initialEntropy": 16.822987860774944,
+      "currentEntropy": 15.98201168487464,
+      "pastUncertainty": 0.8409761759031352,
+      "firstBitInformation": 0.14861134531878395,
+      "mapAccuracy": 0.692844274144613,
+      "normalization": 1.0000000000000135
+    },
+    {
+      "n": 17,
+      "p": 0.57,
+      "initialEntropy": 16.758855632041637,
+      "currentEntropy": 15.967895434355825,
+      "pastUncertainty": 0.7909601977107804,
+      "firstBitInformation": 0.19485483946821414,
+      "mapAccuracy": 0.7219675122469794,
+      "normalization": 0.999999999998603
+    },
+    {
+      "n": 17,
+      "p": 0.58,
+      "initialEntropy": 16.684716215572113,
+      "currentEntropy": 15.947376767190853,
+      "pastUncertainty": 0.7373394483899621,
+      "firstBitInformation": 0.2441144466436036,
+      "mapAccuracy": 0.7497903467574285,
+      "normalization": 1.0000000000001696
+    },
+    {
+      "n": 17,
+      "p": 0.59,
+      "initialEntropy": 16.600507968883008,
+      "currentEntropy": 15.9191787903858,
+      "pastUncertainty": 0.6813291785018588,
+      "firstBitInformation": 0.295171290256549,
+      "mapAccuracy": 0.7761894760399008,
+      "normalization": 1.0000000000003204
+    },
+    {
+      "n": 17,
+      "p": 0.6,
+      "initialEntropy": 16.506160105729364,
+      "currentEntropy": 15.882081752750583,
+      "pastUncertainty": 0.6240783529746655,
+      "firstBitInformation": 0.3468722414799482,
+      "mapAccuracy": 0.8010635103237743,
+      "normalization": 1.0000000000003504
+    },
+    {
+      "n": 17,
+      "p": 0.61,
+      "initialEntropy": 16.40159232458648,
+      "currentEntropy": 15.834948463249692,
+      "pastUncertainty": 0.5666438613213876,
+      "firstBitInformation": 0.39815568718363703,
+      "mapAccuracy": 0.8243339358475336,
+      "normalization": 1.0000000000003815
+    },
+    {
+      "n": 17,
+      "p": 0.62,
+      "initialEntropy": 16.28671437784709,
+      "currentEntropy": 15.776742044819883,
+      "pastUncertainty": 0.5099723330401364,
+      "firstBitInformation": 0.44806968918705825,
+      "mapAccuracy": 0.8459455677866228,
+      "normalization": 0.9999999999999696
+    },
+    {
+      "n": 17,
+      "p": 0.63,
+      "initialEntropy": 16.16142557568012,
+      "currentEntropy": 15.706537261870524,
+      "pastUncertainty": 0.45488831379271566,
+      "firstBitInformation": 0.49578377889431113,
+      "mapAccuracy": 0.8658664928406915,
+      "normalization": 1.0000000000001863
+    },
+    {
+      "n": 17,
+      "p": 0.64,
+      "initialEntropy": 16.025614217343367,
+      "currentEntropy": 15.623526436000597,
+      "pastUncertainty": 0.40208778132929063,
+      "firstBitInformation": 0.540595407926429,
+      "mapAccuracy": 0.8840875162591341,
+      "normalization": 0.9999999999995323
+    },
+    {
+      "n": 17,
+      "p": 0.65,
+      "initialEntropy": 15.879156941383346,
+      "currentEntropy": 15.527020777890193,
+      "pastUncertainty": 0.3521361634860581,
+      "firstBitInformation": 0.5819318918891101,
+      "mapAccuracy": 0.9006211413279335,
+      "normalization": 1.0000000000004805
+    },
+    {
+      "n": 17,
+      "p": 0.66,
+      "initialEntropy": 15.72191798454151,
+      "currentEntropy": 15.4164478301775,
+      "pastUncertainty": 0.3054701543788796,
+      "firstBitInformation": 0.6193485505942118,
+      "mapAccuracy": 0.9155001217607135,
+      "normalization": 0.9999999999995944
+    },
+    {
+      "n": 17,
+      "p": 0.67,
+      "initialEntropy": 15.553748337255367,
+      "currentEntropy": 15.291345621822678,
+      "pastUncertainty": 0.26240271542594545,
+      "firstBitInformation": 0.652523657353617,
+      "mapAccuracy": 0.9287756383868411,
+      "normalization": 0.9999999999996373
+    },
+    {
+      "n": 17,
+      "p": 0.68,
+      "initialEntropy": 15.374484781316394,
+      "currentEntropy": 15.151354074601755,
+      "pastUncertainty": 0.22313070670115845,
+      "firstBitInformation": 0.6812507510234332,
+      "mapAccuracy": 0.9405151609283877,
+      "normalization": 1.0000000000004494
+    },
+    {
+      "n": 17,
+      "p": 0.69,
+      "initialEntropy": 15.183948792423566,
+      "currentEntropy": 14.99620416078266,
+      "pastUncertainty": 0.1877446316256054,
+      "firstBitInformation": 0.7054288267520553,
+      "mapAccuracy": 0.9508000630407839,
+      "normalization": 1.0000000000004847
+    },
+    {
+      "n": 17,
+      "p": 0.7,
+      "initialEntropy": 14.981945286921777,
+      "currentEntropy": 14.825705283403458,
+      "pastUncertainty": 0.15624000351230055,
+      "firstBitInformation": 0.7250508957181643,
+      "mapAccuracy": 0.959723063945597,
+      "normalization": 0.9999999999995474
+    },
+    {
+      "n": 17,
+      "p": 0.71,
+      "initialEntropy": 14.768261187769879,
+      "currentEntropy": 14.63973132517192,
+      "pastUncertainty": 0.12852986260645535,
+      "firstBitInformation": 0.7401913837329639,
+      "mapAccuracy": 0.9673855728802493,
+      "normalization": 1.000000000000267
+    },
+    {
+      "n": 17,
+      "p": 0.72,
+      "initialEntropy": 14.54266377952222,
+      "currentEntropy": 14.43820578731596,
+      "pastUncertainty": 0.10445799219974605,
+      "firstBitInformation": 0.7509928183605201,
+      "mapAccuracy": 0.9738950129152976,
+      "normalization": 1.0000000000005236
+    },
+    {
+      "n": 17,
+      "p": 0.73,
+      "initialEntropy": 14.304898815538987,
+      "currentEntropy": 14.221086409997392,
+      "pastUncertainty": 0.08381240555127537,
+      "firstBitInformation": 0.7576522306568981,
+      "mapAccuracy": 0.979362198673897,
+      "normalization": 0.9999999999999379
+    },
+    {
+      "n": 17,
+      "p": 0.74,
+      "initialEntropy": 14.054688332374504,
+      "currentEntropy": 13.988349628377065,
+      "pastUncertainty": 0.0663387039905961,
+      "firstBitInformation": 0.7604076685019673,
+      "mapAccuracy": 0.9838988379511512,
+      "normalization": 1.0000000000000948
+    },
+    {
+      "n": 17,
+      "p": 0.75,
+      "initialEntropy": 13.791728115805258,
+      "currentEntropy": 13.73997517395261,
+      "pastUncertainty": 0.051752941843265766,
+      "firstBitInformation": 0.7595251826158708,
+      "mapAccuracy": 0.9876152205979452,
+      "normalization": 1
+    },
+    {
+      "n": 17,
+      "p": 0.76,
+      "initialEntropy": 13.515684749536879,
+      "currentEntropy": 13.475931073461703,
+      "pastUncertainty": 0.03975367607351456,
+      "firstBitInformation": 0.755286603310977,
+      "mapAccuracy": 0.9906181492659744,
+      "normalization": 0.9999999999996763
+    },
+    {
+      "n": 17,
+      "p": 0.77,
+      "initialEntropy": 13.22619216029114,
+      "currentEntropy": 13.196159232896992,
+      "pastUncertainty": 0.030032927383387132,
+      "firstBitInformation": 0.7479783761631563,
+      "mapAccuracy": 0.9930091562640142,
+      "normalization": 1.0000000000003286
+    },
+    {
+      "n": 17,
+      "p": 0.78,
+      "initialEntropy": 12.922847550353415,
+      "currentEntropy": 12.90056171633773,
+      "pastUncertainty": 0.0222858340088452,
+      "firstBitInformation": 0.7378816689531332,
+      "mapAccuracy": 0.9948830390387261,
+      "normalization": 1.00000000000006
+    },
+    {
+      "n": 17,
+      "p": 0.79,
+      "initialEntropy": 12.60520657883165,
+      "currentEntropy": 12.588987740609921,
+      "pastUncertainty": 0.016218838216301518,
+      "firstBitInformation": 0.725263901714978,
+      "mapAccuracy": 0.9963267342091364,
+      "normalization": 1.0000000000000802
+    },
+    {
+      "n": 17,
+      "p": 0.8,
+      "initialEntropy": 12.27277761308516,
+      "currentEntropy": 12.261221306317617,
+      "pastUncertainty": 0.011556306766481256,
+      "firstBitInformation": 0.7103717881208711,
+      "mapAccuracy": 0.9974185371627102,
+      "normalization": 0.9999999999999512
+    },
+    {
+      "n": 17,
+      "p": 0.81,
+      "initialEntropy": 11.925014818026256,
+      "currentEntropy": 11.91696926964231,
+      "pastUncertainty": 0.008045548387568536,
+      "firstBitInformation": 0.6934259114963289,
+      "mapAccuracy": 0.9982276613249128,
+      "normalization": 1.0000000000001452
+    },
+    {
+      "n": 17,
+      "p": 0.82,
+      "initialEntropy": 11.561309777380758,
+      "currentEntropy": 11.555849525938992,
+      "pastUncertainty": 0.005460251435022645,
+      "firstBitInformation": 0.674616794293258,
+      "mapAccuracy": 0.9988141190008802,
+      "normalization": 1.000000000000087
+    },
+    {
+      "n": 17,
+      "p": 0.83,
+      "initialEntropy": 11.180981238651732,
+      "currentEntropy": 11.17737881742711,
+      "pastUncertainty": 0.0036024212226785225,
+      "firstBitInformation": 0.6541023575215348,
+      "mapAccuracy": 0.9992288947254225,
+      "normalization": 1.0000000000000973
+    },
+    {
+      "n": 17,
+      "p": 0.84,
+      "initialEntropy": 10.783262428889625,
+      "currentEntropy": 10.780959482042853,
+      "pastUncertainty": 0.0023029468475360493,
+      "firstBitInformation": 0.6320066077930282,
+      "mapAccuracy": 0.9995143724906953,
+      "normalization": 1.00000000000002
+    },
+    {
+      "n": 17,
+      "p": 0.85,
+      "initialEntropy": 10.367285180178808,
+      "currentEntropy": 10.365864210459195,
+      "pastUncertainty": 0.0014209697230310086,
+      "firstBitInformation": 0.6084193349933673,
+      "mapAccuracy": 0.9997049709916481,
+      "normalization": 0.9999999999999252
+    },
+    {
+      "n": 17,
+      "p": 0.86,
+      "initialEntropy": 9.93205979792855,
+      "currentEntropy": 9.931217539181155,
+      "pastUncertainty": 0.0008422587579778105,
+      "firstBitInformation": 0.5833965528848774,
+      "mapAccuracy": 0.9998279359274537,
+      "normalization": 0.9999999999999147
+    },
+    {
+      "n": 17,
+      "p": 0.87,
+      "initialEntropy": 9.476449145475813,
+      "currentEntropy": 9.47597232668354,
+      "pastUncertainty": 0.0004768188081371897,
+      "firstBitInformation": 0.556961366219853,
+      "mapAccuracy": 0.9999042361335083,
+      "normalization": 0.9999999999998059
+    },
+    {
+      "n": 17,
+      "p": 0.88,
+      "initialEntropy": 8.999134709885194,
+      "currentEntropy": 8.998878741113609,
+      "pastUncertainty": 0.00025596877355763567,
+      "firstBitInformation": 0.5291048965138075,
+      "mapAccuracy": 0.9999495106211537,
+      "normalization": 0.9999999999998253
+    },
+    {
+      "n": 17,
+      "p": 0.89,
+      "initialEntropy": 8.498571288796976,
+      "currentEntropy": 8.498442165650285,
+      "pastUncertainty": 0.0001291231445704095,
+      "firstBitInformation": 0.49978683501995613,
+      "mapAccuracy": 0.9999750167719241,
+      "normalization": 1.000000000000029
+    },
+    {
+      "n": 17,
+      "p": 0.9,
+      "initialEntropy": 7.972925091017779,
+      "currentEntropy": 7.972864594871686,
+      "pastUncertainty": 0.00006049615442983231,
+      "firstBitInformation": 0.46893509743485073,
+      "mapAccuracy": 0.9999885355635652,
+      "normalization": 0.9999999999999409
+    },
+    {
+      "n": 17,
+      "p": 0.91,
+      "initialEntropy": 7.419986890089747,
+      "currentEntropy": 7.419960968191219,
+      "pastUncertainty": 0.000025921889178944827,
+      "firstBitInformation": 0.43644389517492366,
+      "mapAccuracy": 0.999995197463013,
+      "normalization": 0.9999999999999702
+    },
+    {
+      "n": 17,
+      "p": 0.92,
+      "initialEntropy": 6.8370462334386355,
+      "currentEntropy": 6.837036285074103,
+      "pastUncertainty": 0.000009948352200740705,
+      "firstBitInformation": 0.4021692418500728,
+      "mapAccuracy": 0.9999982022262002,
+      "normalization": 0.9999999999999118
+    },
+    {
+      "n": 17,
+      "p": 0.93,
+      "initialEntropy": 6.220702065303792,
+      "currentEntropy": 6.220698744409163,
+      "pastUncertainty": 0.0000033209058385147932,
+      "firstBitInformation": 0.3659203299943849,
+      "mapAccuracy": 0.99999941635466,
+      "normalization": 0.9999999999999638
+    },
+    {
+      "n": 17,
+      "p": 0.94,
+      "initialEntropy": 5.5665636256261,
+      "currentEntropy": 5.566562701925375,
+      "pastUncertainty": 9.237072457854442e-7,
+      "firstBitInformation": 0.3274439954472304,
+      "mapAccuracy": 0.9999998427160466,
+      "normalization": 1.0000000000000093
+    },
+    {
+      "n": 17,
+      "p": 0.95,
+      "initialEntropy": 4.868748270971257,
+      "currentEntropy": 4.86874807067783,
+      "pastUncertainty": 2.002878749724751e-7,
+      "firstBitInformation": 0.2863967568280816,
+      "mapAccuracy": 0.9999999671281357,
+      "normalization": 0.9999999999999472
+    },
+    {
+      "n": 17,
+      "p": 0.96,
+      "initialEntropy": 4.118967214401054,
+      "currentEntropy": 4.118967184126715,
+      "pastUncertainty": 3.027752807663243e-8,
+      "firstBitInformation": 0.24229215880488672,
+      "mapAccuracy": 0.9999999952454537,
+      "normalization": 1.000000000000011
+    },
+    {
+      "n": 17,
+      "p": 0.97,
+      "initialEntropy": 3.3046615831367974,
+      "currentEntropy": 3.304661580553028,
+      "pastUncertainty": 2.587935171053269e-9,
+      "firstBitInformation": 0.19439185524364117,
+      "mapAccuracy": 0.9999999996160188,
+      "normalization": 0.9999999999999836
+    },
+    {
+      "n": 17,
+      "p": 0.98,
+      "initialEntropy": 2.4044892232109527,
+      "currentEntropy": 2.4044892231338646,
+      "pastUncertainty": 7.811590839860855e-11,
+      "firstBitInformation": 0.14144054246370485,
+      "mapAccuracy": 0.9999999999881809,
+      "normalization": 1.0000000000000246
+    },
+    {
+      "n": 17,
+      "p": 0.99,
+      "initialEntropy": 1.373483310230491,
+      "currentEntropy": 1.373483310228779,
+      "pastUncertainty": 1.8514171713158474e-13,
+      "firstBitInformation": 0.08079313589572609,
+      "mapAccuracy": 0.9999999999990938,
+      "normalization": 0.9999999999999933
+    },
+    {
+      "n": 17,
+      "p": 1,
+      "initialEntropy": 0,
+      "currentEntropy": 0,
+      "pastUncertainty": 0,
+      "firstBitInformation": 0,
+      "mapAccuracy": 1,
+      "normalization": 1
+    }
+  ]
+}

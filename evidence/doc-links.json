@@ -1,0 +1,156 @@
+{
+  "result": "passed",
+  "localLinks": 30,
+  "links": [
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/verification.json",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "data/manifest.json",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/browser-checks.json",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/laboratory.png",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/mobile-laboratory.png",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/higher-order-memory.png",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/accessibility.json",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/contrast.json",
+      "exists": true
+    },
+    {
+      "document": "EVIDENCE.md",
+      "target": "evidence/roundtrip.json",
+      "exists": true
+    },
+    {
+      "document": "PRIOR.md",
+      "target": "evidence/prior-sensitivity.png",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "index.html",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "index.html",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "MATH.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "PRIOR.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "HORIZON.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "CODES.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "JOURNAL.md",
+      "exists": true
+    },
+    {
+      "document": "README.md",
+      "target": "REPORT.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "JOURNAL.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "index.html",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "atlas-ztracenych-minulosti.zip",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "MATH.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "PRIOR.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "evidence/prior-sensitivity.png",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "HORIZON.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "CODES.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "EVIDENCE.md",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "evidence/verification.json",
+      "exists": true
+    },
+    {
+      "document": "REPORT.md",
+      "target": "evidence/roundtrip.json",
+      "exists": true
+    }
+  ]
+}

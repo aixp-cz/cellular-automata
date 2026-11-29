@@ -1,0 +1,19 @@
+{
+  "node": "v24.20.0",
+  "checks": [
+    "29 artifact hashes match the build manifest",
+    "All stored ensemble measurements recompute and satisfy entropy bounds",
+    "CSV contains the same 9,900 points as the JSON atlas",
+    "All relation-space dimensions and weight spectra recompute",
+    "All 101 prior points match enumeration, independent pair formula, and the chain rule",
+    "All 272 finite transition graphs match stored depths, cycles, and eventual entropy",
+    "Offline HTML embeds the current sources and data; all scripts parse"
+  ],
+  "numericalPoints": 9900,
+  "algebraChecks": 1056,
+  "relationCases": 265,
+  "priorCases": 101,
+  "graphCases": 272,
+  "directGraphChecks": 0,
+  "directStateSteps": 0
+}

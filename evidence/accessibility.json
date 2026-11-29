@@ -1,0 +1,623 @@
+{
+  "version": "4.14.1",
+  "violations": [],
+  "incomplete": [
+    {
+      "id": "color-contrast",
+      "nodes": [
+        {
+          "target": [
+            ".mark"
+          ],
+          "html": "<span class=\"mark\" aria-hidden=\"true\">◉</span>",
+          "failureSummary": "Fix any of the following:\n  Element content contains only non-text characters",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content contains only non-text characters"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"216\"]"
+          ],
+          "html": "<text x=\"30\" y=\"216\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"end\">0</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"173.5\"]"
+          ],
+          "html": "<text x=\"30\" y=\"173.5\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"end\">4,25</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"131\"]"
+          ],
+          "html": "<text x=\"30\" y=\"131\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"end\">8,5</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"88.5\"]"
+          ],
+          "html": "<text x=\"30\" y=\"88.5\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"end\">12,75</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"46\"]"
+          ],
+          "html": "<text x=\"30\" y=\"46\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"end\">17</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"42\"][y=\"233\"][font-size=\"10\"]"
+          ],
+          "html": "<text x=\"42\" y=\"233\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"middle\">0</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"184\"]"
+          ],
+          "html": "<text x=\"184\" y=\"233\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"middle\">8</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"326\"]"
+          ],
+          "html": "<text x=\"326\" y=\"233\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"middle\">16</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"468\"]"
+          ],
+          "html": "<text x=\"468\" y=\"233\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"middle\">24</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"610\"][y=\"233\"][font-size=\"10\"]"
+          ],
+          "html": "<text x=\"610\" y=\"233\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"middle\">32</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"13\"]"
+          ],
+          "html": "<text x=\"42\" y=\"13\" fill=\"#576b69\" font-size=\"10\">H [bit]</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"253\"]"
+          ],
+          "html": "<text x=\"610\" y=\"253\" fill=\"#576b69\" font-size=\"10\" text-anchor=\"end\">čas →</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"48.23529411764706\"]"
+          ],
+          "html": "<text x=\"48.23529411764706\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">1</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"51.529411764705884\"]"
+          ],
+          "html": "<text x=\"27\" y=\"51.529411764705884\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">1</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"64.70588235294117\"]"
+          ],
+          "html": "<text x=\"64.70588235294117\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">2</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"68\"]"
+          ],
+          "html": "<text x=\"27\" y=\"68\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">2</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"81.17647058823529\"]"
+          ],
+          "html": "<text x=\"81.17647058823529\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">3</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"84.47058823529412\"]"
+          ],
+          "html": "<text x=\"27\" y=\"84.47058823529412\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">3</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"97.6470588235294\"]"
+          ],
+          "html": "<text x=\"97.6470588235294\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">4</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"100.94117647058823\"]"
+          ],
+          "html": "<text x=\"27\" y=\"100.94117647058823\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">4</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"114.11764705882352\"]"
+          ],
+          "html": "<text x=\"114.11764705882352\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">5</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"117.41176470588235\"]"
+          ],
+          "html": "<text x=\"27\" y=\"117.41176470588235\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">5</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"130.58823529411762\"]"
+          ],
+          "html": "<text x=\"130.58823529411762\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">6</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"133.88235294117646\"]"
+          ],
+          "html": "<text x=\"27\" y=\"133.88235294117646\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">6</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"147.05882352941177\"]"
+          ],
+          "html": "<text x=\"147.05882352941177\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">7</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"150.35294117647058\"]"
+          ],
+          "html": "<text x=\"27\" y=\"150.35294117647058\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">7</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"163.52941176470586\"]"
+          ],
+          "html": "<text x=\"163.52941176470586\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">8</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"166.8235294117647\"]"
+          ],
+          "html": "<text x=\"27\" y=\"166.8235294117647\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">8</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"180\"]"
+          ],
+          "html": "<text x=\"180\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">9</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"183.29411764705878\"]"
+          ],
+          "html": "<text x=\"27\" y=\"183.29411764705878\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">9</text>",
+          "failureSummary": "Fix any of the following:\n  Element content is too short to determine if it is actual text content",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element content is too short to determine if it is actual text content"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"196.4705882352941\"]"
+          ],
+          "html": "<text x=\"196.4705882352941\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">10</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"199.7647058823529\"]"
+          ],
+          "html": "<text x=\"27\" y=\"199.7647058823529\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">10</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"212.94117647058823\"]"
+          ],
+          "html": "<text x=\"212.94117647058823\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">11</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"216.23529411764702\"]"
+          ],
+          "html": "<text x=\"27\" y=\"216.23529411764702\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">11</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"229.41176470588232\"]"
+          ],
+          "html": "<text x=\"229.41176470588232\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">12</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"232.70588235294113\"]"
+          ],
+          "html": "<text x=\"27\" y=\"232.70588235294113\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">12</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"245.88235294117646\"]"
+          ],
+          "html": "<text x=\"245.88235294117646\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">13</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"249.17647058823525\"]"
+          ],
+          "html": "<text x=\"27\" y=\"249.17647058823525\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">13</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"262.35294117647055\"]"
+          ],
+          "html": "<text x=\"262.35294117647055\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">14</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"265.6470588235294\"]"
+          ],
+          "html": "<text x=\"27\" y=\"265.6470588235294\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">14</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"278.8235294117647\"]"
+          ],
+          "html": "<text x=\"278.8235294117647\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">15</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"282.1176470588235\"]"
+          ],
+          "html": "<text x=\"27\" y=\"282.1176470588235\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">15</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"295.2941176470588\"]"
+          ],
+          "html": "<text x=\"295.2941176470588\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">16</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"298.5882352941176\"]"
+          ],
+          "html": "<text x=\"27\" y=\"298.5882352941176\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">16</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[x=\"311.7647058823529\"]"
+          ],
+          "html": "<text x=\"311.7647058823529\" y=\"28\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"middle\">17</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        },
+        {
+          "target": [
+            "text[y=\"315.0588235294117\"]"
+          ],
+          "html": "<text x=\"27\" y=\"315.0588235294117\" fill=\"#576b69\" font-size=\"9\" text-anchor=\"end\">17</text>",
+          "failureSummary": "Fix any of the following:\n  Element's background color could not be determined because element contains an image node",
+          "checks": [
+            {
+              "id": "color-contrast",
+              "message": "Element's background color could not be determined because element contains an image node"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "passes": 28
+}

@@ -1,0 +1,98 @@
+{
+  "allRules": 256,
+  "additionalCases": 44,
+  "measuredPoints": 9900,
+  "independentAlgebraChecks": 990,
+  "bijectiveOnLength10": [
+    15,
+    51,
+    85,
+    105,
+    150,
+    170,
+    204,
+    240
+  ],
+  "entropyZeroAt32OnLength10": [
+    0,
+    8,
+    64,
+    239,
+    253,
+    255
+  ],
+  "selected": [
+    {
+      "rule": 0,
+      "H1": 0,
+      "H32": 0,
+      "support32": 1,
+      "bitMemory32": 0,
+      "relationMemory32": 0
+    },
+    {
+      "rule": 30,
+      "H1": 9.802734375,
+      "H32": 6.054529880806665,
+      "support32": 178,
+      "bitMemory32": 0.1567946302476234,
+      "relationMemory32": 0.15352201214249972
+    },
+    {
+      "rule": 54,
+      "H1": 8.698080268329793,
+      "H32": 6.18126652112674,
+      "support32": 121,
+      "bitMemory32": 0.16696684409334106,
+      "relationMemory32": 0.1762208647594492
+    },
+    {
+      "rule": 90,
+      "H1": 8,
+      "H32": 8,
+      "support32": 256,
+      "bitMemory32": 0,
+      "relationMemory32": 0
+    },
+    {
+      "rule": 110,
+      "H1": 8.879815038587958,
+      "H32": 6.434956225046412,
+      "support32": 131,
+      "bitMemory32": 0.10010267401842299,
+      "relationMemory32": 0.15092043634120333
+    },
+    {
+      "rule": 150,
+      "H1": 10,
+      "H32": 10,
+      "support32": 1024,
+      "bitMemory32": 1,
+      "relationMemory32": 1
+    },
+    {
+      "rule": 170,
+      "H1": 10,
+      "H32": 10,
+      "support32": 1024,
+      "bitMemory32": 1,
+      "relationMemory32": 1
+    },
+    {
+      "rule": 184,
+      "H1": 8.628137001937288,
+      "H32": 6.553984826293383,
+      "support32": 244,
+      "bitMemory32": 0.47584058397781637,
+      "relationMemory32": 0.45698639144889985
+    },
+    {
+      "rule": 204,
+      "H1": 10,
+      "H32": 10,
+      "support32": 1024,
+      "bitMemory32": 1,
+      "relationMemory32": 1
+    }
+  ]
+}

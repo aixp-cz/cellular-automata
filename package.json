@@ -1,0 +1,15 @@
+{
+  "name": "atlas-ztracenych-minulosti",
+  "version": "1.0.0",
+  "private": true,
+  "description": "An exact finite-world laboratory for information loss in cellular automata",
+  "scripts": {
+    "test": "node --test",
+    "measure": "node scripts/measure.cjs && node scripts/measure-relations.cjs && node scripts/measure-prior.cjs && node scripts/measure-horizon.cjs",
+    "build": "node scripts/build.cjs",
+    "start": "node scripts/serve.cjs",
+    "verify": "node --test && node scripts/verify.cjs",
+    "reproduce": "npm run measure && npm run build && npm run verify"
+  },
+  "engines": { "node": ">=20" }
+}

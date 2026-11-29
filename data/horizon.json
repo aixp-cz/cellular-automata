@@ -1,0 +1,7136 @@
+{
+  "schemaVersion": 1,
+  "criterion": "eventual uniform-initial ensemble entropy from cycle-phase masses, not uniform cycle counting",
+  "rules": [
+    {
+      "rule": 0,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 1024,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 1,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 61,
+      "cycleStates": 122,
+      "largestCycle": 2,
+      "largestBasin": 444,
+      "eventualEntropy": 4.34331233622527,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 4.34331233622527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 2,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 540,
+      "eventualEntropy": 4.850405485516749,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 4.850405485516749,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 3,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 220,
+      "eventualEntropy": 6.992420492310652,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.992420492310652,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 4,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 123,
+      "cycleStates": 123,
+      "largestCycle": 1,
+      "largestBasin": 277,
+      "eventualEntropy": 5.076450517667082,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 123
+        }
+      ],
+      "entropyAt32": 5.076450517667082,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 5,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 153,
+      "cycleStates": 289,
+      "largestCycle": 2,
+      "largestBasin": 122,
+      "eventualEntropy": 6.996640762186865,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 17
+        },
+        {
+          "length": 2,
+          "cycles": 136
+        }
+      ],
+      "entropyAt32": 6.996640762186865,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 6,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 18,
+      "cycleStates": 133,
+      "largestCycle": 10,
+      "largestBasin": 200,
+      "eventualEntropy": 6.373553406760601,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.373553406760601,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 7,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 69,
+      "largestCycle": 20,
+      "largestBasin": 397,
+      "eventualEntropy": 4.926023402774231,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 3
+        }
+      ],
+      "entropyAt32": 4.926023402774231,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 8,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 1024,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 9,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 7,
+      "cycleStates": 62,
+      "largestCycle": 15,
+      "largestBasin": 250,
+      "eventualEntropy": 5.2213921906940115,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 5.221392190694012,
+      "additionalLoss": 8.881784197001252e-16
+    },
+    {
+      "rule": 10,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 14,
+      "cycleStates": 121,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.75,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.75,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 11,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 15,
+      "cycleStates": 132,
+      "largestCycle": 10,
+      "largestBasin": 215,
+      "eventualEntropy": 6.437225916617994,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.437225916617994,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 12,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 123,
+      "cycleStates": 123,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.778153111246086,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 123
+        }
+      ],
+      "entropyAt32": 6.778153111246086,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 13,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 18,
+      "cycleStates": 19,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 3.765407813820455,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 17
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 3.765407813820455,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 14,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 19,
+      "cycleStates": 148,
+      "largestCycle": 10,
+      "largestBasin": 330,
+      "eventualEntropy": 6.342296145202377,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.342296145202377,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 15,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 108,
+      "cycleStates": 1024,
+      "largestCycle": 10,
+      "largestBasin": 10,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 6
+        },
+        {
+          "length": 10,
+          "cycles": 99
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 16,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 540,
+      "eventualEntropy": 4.850405485516749,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 4.850405485516749,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 17,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 220,
+      "eventualEntropy": 6.992420492310652,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.992420492310652,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 18,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 26,
+      "cycleStates": 81,
+      "largestCycle": 6,
+      "largestBasin": 134,
+      "eventualEntropy": 5.606845166748374,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 15
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.606845166748373,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 19,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 61,
+      "cycleStates": 122,
+      "largestCycle": 2,
+      "largestBasin": 169,
+      "eventualEntropy": 6.199619491249333,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 6.199619491249333,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 20,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 18,
+      "cycleStates": 133,
+      "largestCycle": 10,
+      "largestBasin": 200,
+      "eventualEntropy": 6.373553406760601,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.373553406760601,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 21,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 69,
+      "largestCycle": 20,
+      "largestBasin": 397,
+      "eventualEntropy": 4.926023402774231,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 3
+        }
+      ],
+      "entropyAt32": 4.926023402774231,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 22,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 28,
+      "cycleStates": 123,
+      "largestCycle": 6,
+      "largestBasin": 142,
+      "eventualEntropy": 6.030404859908305,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 4,
+          "cycles": 15
+        },
+        {
+          "length": 6,
+          "cycles": 10
+        }
+      ],
+      "entropyAt32": 6.030404859908305,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 23,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 63,
+      "cycleStates": 124,
+      "largestCycle": 2,
+      "largestBasin": 242,
+      "eventualEntropy": 5.9952317950620415,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 5.9952317950620415,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 24,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 25,
+      "n": 10,
+      "maxDepth": 12,
+      "cycleCount": 6,
+      "cycleStates": 117,
+      "largestCycle": 30,
+      "largestBasin": 600,
+      "eventualEntropy": 6.133576081594674,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.133576081594675,
+      "additionalLoss": 8.881784197001252e-16
+    },
+    {
+      "rule": 26,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 19,
+      "cycleStates": 276,
+      "largestCycle": 20,
+      "largestBasin": 125,
+      "eventualEntropy": 7.851088263200957,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 20,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 7.851088263200957,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 27,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 120,
+      "eventualEntropy": 7.911145832492392,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.911145832492392,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 28,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 33,
+      "cycleStates": 63,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 4.890303341500657,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 2,
+          "cycles": 30
+        }
+      ],
+      "entropyAt32": 4.890303341500657,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 29,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 223,
+      "cycleStates": 444,
+      "largestCycle": 2,
+      "largestBasin": 11,
+      "eventualEntropy": 8.628137001937288,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 221
+        }
+      ],
+      "entropyAt32": 8.628137001937288,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 30,
+      "n": 10,
+      "maxDepth": 46,
+      "cycleCount": 6,
+      "cycleStates": 38,
+      "largestCycle": 15,
+      "largestBasin": 420,
+      "eventualEntropy": 5.142264346894174,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.054529880806665,
+      "additionalLoss": 0.9122655339124917
+    },
+    {
+      "rule": 31,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 69,
+      "largestCycle": 20,
+      "largestBasin": 397,
+      "eventualEntropy": 4.926023402774232,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 3
+        }
+      ],
+      "entropyAt32": 4.926023402774232,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 32,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 2,
+      "cycleStates": 3,
+      "largestCycle": 2,
+      "largestBasin": 1022,
+      "eventualEntropy": 0.022346260236084953,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.022346260236084953,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 33,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 62,
+      "cycleStates": 124,
+      "largestCycle": 2,
+      "largestBasin": 157,
+      "eventualEntropy": 6.219633477360436,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 62
+        }
+      ],
+      "entropyAt32": 6.219633477360436,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 34,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 15,
+      "cycleStates": 123,
+      "largestCycle": 10,
+      "largestBasin": 150,
+      "eventualEntropy": 6.778153111246086,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.778153111246086,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 35,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 294,
+      "largestCycle": 20,
+      "largestBasin": 420,
+      "eventualEntropy": 7.2797970039612245,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.2797970039612245,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 36,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 504,
+      "eventualEntropy": 3.2135523447157848,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 3.2135523447157848,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 37,
+      "n": 10,
+      "maxDepth": 13,
+      "cycleCount": 26,
+      "cycleStates": 52,
+      "largestCycle": 2,
+      "largestBasin": 94,
+      "eventualEntropy": 5.172230647144997,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 26
+        }
+      ],
+      "entropyAt32": 5.172230647144997,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 38,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 22,
+      "cycleStates": 201,
+      "largestCycle": 10,
+      "largestBasin": 120,
+      "eventualEntropy": 7.261905274573813,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        }
+      ],
+      "entropyAt32": 7.261905274573813,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 39,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 120,
+      "eventualEntropy": 7.9111458324923944,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.9111458324923944,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 40,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 4,
+      "cycleStates": 18,
+      "largestCycle": 10,
+      "largestBasin": 1007,
+      "eventualEntropy": 0.18976669552457798,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.18976669552457798,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 41,
+      "n": 10,
+      "maxDepth": 13,
+      "cycleCount": 9,
+      "cycleStates": 154,
+      "largestCycle": 40,
+      "largestBasin": 380,
+      "eventualEntropy": 6.433910931457067,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 40,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.433910931457069,
+      "additionalLoss": 1.7763568394002505e-15
+    },
+    {
+      "rule": 42,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 48,
+      "cycleStates": 443,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 8.388982851850495,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 42
+        }
+      ],
+      "entropyAt32": 8.388982851850495,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 43,
+      "n": 10,
+      "maxDepth": 3,
+      "cycleCount": 28,
+      "cycleStates": 244,
+      "largestCycle": 10,
+      "largestBasin": 140,
+      "eventualEntropy": 7.229976195967066,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 22
+        }
+      ],
+      "entropyAt32": 7.229976195967066,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 44,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 36,
+      "eventualEntropy": 5.262591198978816,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 5.262591198978816,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 45,
+      "n": 10,
+      "maxDepth": 16,
+      "cycleCount": 9,
+      "cycleStates": 732,
+      "largestCycle": 430,
+      "largestBasin": 720,
+      "eventualEntropy": 9.406834460383717,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        },
+        {
+          "length": 60,
+          "cycles": 4
+        },
+        {
+          "length": 430,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 9.406834460383717,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 46,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 47,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 15,
+      "cycleStates": 132,
+      "largestCycle": 10,
+      "largestBasin": 215,
+      "eventualEntropy": 6.437225916617995,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.437225916617995,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 48,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 15,
+      "cycleStates": 123,
+      "largestCycle": 10,
+      "largestBasin": 150,
+      "eventualEntropy": 6.778153111246086,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.778153111246086,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 49,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 294,
+      "largestCycle": 20,
+      "largestBasin": 420,
+      "eventualEntropy": 7.2797970039612245,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.2797970039612245,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 50,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 62,
+      "cycleStates": 123,
+      "largestCycle": 2,
+      "largestBasin": 242,
+      "eventualEntropy": 5.9932786700620415,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 5.9932786700620415,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 51,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 512,
+      "cycleStates": 1024,
+      "largestCycle": 2,
+      "largestBasin": 2,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 512
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 52,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 22,
+      "cycleStates": 201,
+      "largestCycle": 10,
+      "largestBasin": 120,
+      "eventualEntropy": 7.261905274573813,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        }
+      ],
+      "entropyAt32": 7.261905274573813,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 53,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 120,
+      "eventualEntropy": 7.9111458324923944,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.9111458324923944,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 54,
+      "n": 10,
+      "maxDepth": 10,
+      "cycleCount": 18,
+      "cycleStates": 121,
+      "largestCycle": 30,
+      "largestBasin": 164,
+      "eventualEntropy": 6.18126652112674,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 4,
+          "cycles": 15
+        },
+        {
+          "length": 30,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.18126652112674,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 55,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 61,
+      "cycleStates": 122,
+      "largestCycle": 2,
+      "largestBasin": 169,
+      "eventualEntropy": 6.199619491249337,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 6.199619491249337,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 56,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 17,
+      "cycleStates": 138,
+      "largestCycle": 10,
+      "largestBasin": 210,
+      "eventualEntropy": 6.253197838814573,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.253197838814573,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 57,
+      "n": 10,
+      "maxDepth": 11,
+      "cycleCount": 6,
+      "cycleStates": 34,
+      "largestCycle": 10,
+      "largestBasin": 752,
+      "eventualEntropy": 2.877000703141515,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 2.877000703141515,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 58,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 6,
+      "cycleStates": 43,
+      "largestCycle": 20,
+      "largestBasin": 480,
+      "eventualEntropy": 5.064540170993903,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.064540170993903,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 59,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 294,
+      "largestCycle": 20,
+      "largestBasin": 420,
+      "eventualEntropy": 7.279797003961222,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.279797003961222,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 60,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 10,
+      "cycleStates": 256,
+      "largestCycle": 30,
+      "largestBasin": 120,
+      "eventualEntropy": 8,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 8
+        }
+      ],
+      "entropyAt32": 8,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 61,
+      "n": 10,
+      "maxDepth": 12,
+      "cycleCount": 6,
+      "cycleStates": 117,
+      "largestCycle": 30,
+      "largestBasin": 600,
+      "eventualEntropy": 6.133576081594677,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.1335760815946765,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 62,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 38,
+      "cycleStates": 131,
+      "largestCycle": 20,
+      "largestBasin": 760,
+      "eventualEntropy": 5.644552891408131,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 3,
+          "cycles": 35
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.644552891408131,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 63,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 220,
+      "eventualEntropy": 6.992420492310653,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.992420492310653,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 64,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 1024,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 65,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 7,
+      "cycleStates": 62,
+      "largestCycle": 15,
+      "largestBasin": 250,
+      "eventualEntropy": 5.2213921906940115,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 5.221392190694012,
+      "additionalLoss": 8.881784197001252e-16
+    },
+    {
+      "rule": 66,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 67,
+      "n": 10,
+      "maxDepth": 12,
+      "cycleCount": 6,
+      "cycleStates": 117,
+      "largestCycle": 30,
+      "largestBasin": 600,
+      "eventualEntropy": 6.133576081594674,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.133576081594675,
+      "additionalLoss": 8.881784197001252e-16
+    },
+    {
+      "rule": 68,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 123,
+      "cycleStates": 123,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.778153111246086,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 123
+        }
+      ],
+      "entropyAt32": 6.778153111246086,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 69,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 18,
+      "cycleStates": 19,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 3.765407813820455,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 17
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 3.765407813820455,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 70,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 33,
+      "cycleStates": 63,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 4.890303341500657,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 2,
+          "cycles": 30
+        }
+      ],
+      "entropyAt32": 4.890303341500657,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 71,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 223,
+      "cycleStates": 444,
+      "largestCycle": 2,
+      "largestBasin": 11,
+      "eventualEntropy": 8.628137001937288,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 221
+        }
+      ],
+      "entropyAt32": 8.628137001937288,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 72,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 514,
+      "eventualEntropy": 3.229644034465982,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 3.229644034465982,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 73,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 61,
+      "cycleStates": 192,
+      "largestCycle": 8,
+      "largestBasin": 67,
+      "eventualEntropy": 6.778523042817787,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 10
+        },
+        {
+          "length": 2,
+          "cycles": 21
+        },
+        {
+          "length": 3,
+          "cycles": 20
+        },
+        {
+          "length": 8,
+          "cycles": 10
+        }
+      ],
+      "entropyAt32": 6.7785230428177865,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 74,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 14,
+      "cycleStates": 151,
+      "largestCycle": 30,
+      "largestBasin": 170,
+      "eventualEntropy": 6.891544869678806,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 6.891544869678806,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 75,
+      "n": 10,
+      "maxDepth": 16,
+      "cycleCount": 9,
+      "cycleStates": 732,
+      "largestCycle": 430,
+      "largestBasin": 720,
+      "eventualEntropy": 9.406834460383715,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        },
+        {
+          "length": 60,
+          "cycles": 4
+        },
+        {
+          "length": 430,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 9.406834460383713,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 76,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 443,
+      "cycleStates": 443,
+      "largestCycle": 1,
+      "largestBasin": 11,
+      "eventualEntropy": 8.490223467155877,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 443
+        }
+      ],
+      "entropyAt32": 8.490223467155877,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 77,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 123,
+      "cycleStates": 124,
+      "largestCycle": 2,
+      "largestBasin": 121,
+      "eventualEntropy": 5.9952317950620415,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 122
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.9952317950620415,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 78,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 18,
+      "cycleStates": 18,
+      "largestCycle": 1,
+      "largestBasin": 196,
+      "eventualEntropy": 3.7634546888204548,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 18
+        }
+      ],
+      "entropyAt32": 3.7634546888204548,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 79,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 18,
+      "cycleStates": 19,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 3.7654078138204548,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 17
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 3.7654078138204548,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 80,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 14,
+      "cycleStates": 121,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.75,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.75,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 81,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 15,
+      "cycleStates": 132,
+      "largestCycle": 10,
+      "largestBasin": 215,
+      "eventualEntropy": 6.437225916617994,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.437225916617994,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 82,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 19,
+      "cycleStates": 276,
+      "largestCycle": 20,
+      "largestBasin": 125,
+      "eventualEntropy": 7.851088263200957,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 20,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 7.851088263200957,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 83,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 120,
+      "eventualEntropy": 7.911145832492392,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.911145832492392,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 84,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 19,
+      "cycleStates": 148,
+      "largestCycle": 10,
+      "largestBasin": 330,
+      "eventualEntropy": 6.342296145202377,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.342296145202377,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 85,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 108,
+      "cycleStates": 1024,
+      "largestCycle": 10,
+      "largestBasin": 10,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 6
+        },
+        {
+          "length": 10,
+          "cycles": 99
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 86,
+      "n": 10,
+      "maxDepth": 46,
+      "cycleCount": 6,
+      "cycleStates": 38,
+      "largestCycle": 15,
+      "largestBasin": 420,
+      "eventualEntropy": 5.142264346894173,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.054529880806665,
+      "additionalLoss": 0.9122655339124925
+    },
+    {
+      "rule": 87,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 69,
+      "largestCycle": 20,
+      "largestBasin": 397,
+      "eventualEntropy": 4.926023402774232,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 3
+        }
+      ],
+      "entropyAt32": 4.926023402774232,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 88,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 14,
+      "cycleStates": 151,
+      "largestCycle": 30,
+      "largestBasin": 170,
+      "eventualEntropy": 6.891544869678806,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 6.891544869678806,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 89,
+      "n": 10,
+      "maxDepth": 16,
+      "cycleCount": 9,
+      "cycleStates": 732,
+      "largestCycle": 430,
+      "largestBasin": 720,
+      "eventualEntropy": 9.406834460383715,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        },
+        {
+          "length": 60,
+          "cycles": 4
+        },
+        {
+          "length": 430,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 9.406834460383715,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 90,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 46,
+      "cycleStates": 256,
+      "largestCycle": 6,
+      "largestBasin": 24,
+      "eventualEntropy": 8,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 3,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 40
+        }
+      ],
+      "entropyAt32": 8,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 91,
+      "n": 10,
+      "maxDepth": 13,
+      "cycleCount": 26,
+      "cycleStates": 52,
+      "largestCycle": 2,
+      "largestBasin": 94,
+      "eventualEntropy": 5.172230647144996,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 26
+        }
+      ],
+      "entropyAt32": 5.172230647144996,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 92,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 18,
+      "cycleStates": 18,
+      "largestCycle": 1,
+      "largestBasin": 196,
+      "eventualEntropy": 3.7634546888204548,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 18
+        }
+      ],
+      "entropyAt32": 3.7634546888204548,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 93,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 18,
+      "cycleStates": 19,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 3.7654078138204548,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 17
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 3.7654078138204548,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 94,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 73,
+      "cycleStates": 158,
+      "largestCycle": 6,
+      "largestBasin": 57,
+      "eventualEntropy": 5.641050864311743,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 18
+        },
+        {
+          "length": 2,
+          "cycles": 40
+        },
+        {
+          "length": 3,
+          "cycles": 10
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.641050864311746,
+      "additionalLoss": 2.6645352591003757e-15
+    },
+    {
+      "rule": 95,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 153,
+      "cycleStates": 289,
+      "largestCycle": 2,
+      "largestBasin": 122,
+      "eventualEntropy": 6.996640762186861,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 17
+        },
+        {
+          "length": 2,
+          "cycles": 136
+        }
+      ],
+      "entropyAt32": 6.996640762186861,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 96,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 4,
+      "cycleStates": 18,
+      "largestCycle": 10,
+      "largestBasin": 1007,
+      "eventualEntropy": 0.18976669552457798,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.18976669552457798,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 97,
+      "n": 10,
+      "maxDepth": 13,
+      "cycleCount": 9,
+      "cycleStates": 154,
+      "largestCycle": 40,
+      "largestBasin": 380,
+      "eventualEntropy": 6.433910931457067,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 40,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.433910931457069,
+      "additionalLoss": 1.7763568394002505e-15
+    },
+    {
+      "rule": 98,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 17,
+      "cycleStates": 138,
+      "largestCycle": 10,
+      "largestBasin": 210,
+      "eventualEntropy": 6.253197838814573,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.253197838814573,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 99,
+      "n": 10,
+      "maxDepth": 11,
+      "cycleCount": 6,
+      "cycleStates": 34,
+      "largestCycle": 10,
+      "largestBasin": 752,
+      "eventualEntropy": 2.877000703141515,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 2.877000703141515,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 100,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 36,
+      "eventualEntropy": 5.262591198978816,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 5.262591198978816,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 101,
+      "n": 10,
+      "maxDepth": 16,
+      "cycleCount": 9,
+      "cycleStates": 732,
+      "largestCycle": 430,
+      "largestBasin": 720,
+      "eventualEntropy": 9.406834460383717,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        },
+        {
+          "length": 60,
+          "cycles": 4
+        },
+        {
+          "length": 430,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 9.406834460383717,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 102,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 10,
+      "cycleStates": 256,
+      "largestCycle": 30,
+      "largestBasin": 120,
+      "eventualEntropy": 8,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 8
+        }
+      ],
+      "entropyAt32": 8,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 103,
+      "n": 10,
+      "maxDepth": 12,
+      "cycleCount": 6,
+      "cycleStates": 117,
+      "largestCycle": 30,
+      "largestBasin": 600,
+      "eventualEntropy": 6.133576081594677,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 30,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.1335760815946765,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 104,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 27,
+      "cycleStates": 28,
+      "largestCycle": 2,
+      "largestBasin": 727,
+      "eventualEntropy": 1.977983764371404,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 26
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 1.977983764371404,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 105,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 172,
+      "cycleStates": 1024,
+      "largestCycle": 6,
+      "largestBasin": 6,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 6,
+          "cycles": 170
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 106,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 18,
+      "cycleStates": 548,
+      "largestCycle": 205,
+      "largestBasin": 430,
+      "eventualEntropy": 8.935414672576867,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 205,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 8.935414672576865,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 107,
+      "n": 10,
+      "maxDepth": 13,
+      "cycleCount": 9,
+      "cycleStates": 154,
+      "largestCycle": 40,
+      "largestBasin": 380,
+      "eventualEntropy": 6.433910931457065,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 40,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.433910931457065,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 108,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 221,
+      "cycleStates": 321,
+      "largestCycle": 2,
+      "largestBasin": 19,
+      "eventualEntropy": 7.661567905206466,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 121
+        },
+        {
+          "length": 2,
+          "cycles": 100
+        }
+      ],
+      "entropyAt32": 7.661567905206466,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 109,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 61,
+      "cycleStates": 192,
+      "largestCycle": 8,
+      "largestBasin": 67,
+      "eventualEntropy": 6.7785230428177865,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 10
+        },
+        {
+          "length": 2,
+          "cycles": 21
+        },
+        {
+          "length": 3,
+          "cycles": 20
+        },
+        {
+          "length": 8,
+          "cycles": 10
+        }
+      ],
+      "entropyAt32": 6.778523042817787,
+      "additionalLoss": 8.881784197001252e-16
+    },
+    {
+      "rule": 110,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 15,
+      "cycleStates": 131,
+      "largestCycle": 25,
+      "largestBasin": 270,
+      "eventualEntropy": 6.434956225046409,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 25,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.434956225046412,
+      "additionalLoss": 3.552713678800501e-15
+    },
+    {
+      "rule": 111,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 7,
+      "cycleStates": 62,
+      "largestCycle": 15,
+      "largestBasin": 250,
+      "eventualEntropy": 5.2213921906940115,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 5.221392190694011,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 112,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 48,
+      "cycleStates": 443,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 8.388982851850495,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 42
+        }
+      ],
+      "entropyAt32": 8.388982851850495,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 113,
+      "n": 10,
+      "maxDepth": 3,
+      "cycleCount": 28,
+      "cycleStates": 244,
+      "largestCycle": 10,
+      "largestBasin": 140,
+      "eventualEntropy": 7.229976195967066,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 22
+        }
+      ],
+      "entropyAt32": 7.229976195967066,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 114,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 6,
+      "cycleStates": 43,
+      "largestCycle": 20,
+      "largestBasin": 480,
+      "eventualEntropy": 5.064540170993903,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.064540170993903,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 115,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 294,
+      "largestCycle": 20,
+      "largestBasin": 420,
+      "eventualEntropy": 7.279797003961223,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 7.279797003961223,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 116,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 117,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 15,
+      "cycleStates": 132,
+      "largestCycle": 10,
+      "largestBasin": 215,
+      "eventualEntropy": 6.437225916617995,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.437225916617995,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 118,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 38,
+      "cycleStates": 131,
+      "largestCycle": 20,
+      "largestBasin": 760,
+      "eventualEntropy": 5.644552891408132,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 3,
+          "cycles": 35
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.644552891408132,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 119,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 16,
+      "cycleStates": 277,
+      "largestCycle": 20,
+      "largestBasin": 220,
+      "eventualEntropy": 6.992420492310653,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.992420492310653,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 120,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 18,
+      "cycleStates": 548,
+      "largestCycle": 205,
+      "largestBasin": 430,
+      "eventualEntropy": 8.935414672576869,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 205,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 8.935414672576865,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 121,
+      "n": 10,
+      "maxDepth": 13,
+      "cycleCount": 9,
+      "cycleStates": 154,
+      "largestCycle": 40,
+      "largestBasin": 380,
+      "eventualEntropy": 6.433910931457065,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 2
+        },
+        {
+          "length": 40,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.433910931457065,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 122,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 27,
+      "cycleStates": 83,
+      "largestCycle": 6,
+      "largestBasin": 100,
+      "eventualEntropy": 5.856171261875448,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 16
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.856171261875451,
+      "additionalLoss": 2.6645352591003757e-15
+    },
+    {
+      "rule": 123,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 62,
+      "cycleStates": 124,
+      "largestCycle": 2,
+      "largestBasin": 157,
+      "eventualEntropy": 6.219633477360434,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 62
+        }
+      ],
+      "entropyAt32": 6.219633477360434,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 124,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 15,
+      "cycleStates": 131,
+      "largestCycle": 25,
+      "largestBasin": 270,
+      "eventualEntropy": 6.434956225046408,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 25,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.434956225046412,
+      "additionalLoss": 4.440892098500626e-15
+    },
+    {
+      "rule": 125,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 7,
+      "cycleStates": 62,
+      "largestCycle": 15,
+      "largestBasin": 250,
+      "eventualEntropy": 5.2213921906940115,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 2
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 5.221392190694011,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 126,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 26,
+      "cycleStates": 81,
+      "largestCycle": 6,
+      "largestBasin": 124,
+      "eventualEntropy": 5.602886514870405,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 15
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.602886514870405,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 127,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 61,
+      "cycleStates": 122,
+      "largestCycle": 2,
+      "largestBasin": 444,
+      "eventualEntropy": 4.343312336225269,
+      "cycleLengthHistogram": [
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 4.343312336225269,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 128,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 2,
+      "cycleStates": 2,
+      "largestCycle": 1,
+      "largestBasin": 1023,
+      "eventualEntropy": 0.011173818721219527,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 0.011173818721219527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 129,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 26,
+      "cycleStates": 81,
+      "largestCycle": 6,
+      "largestBasin": 124,
+      "eventualEntropy": 5.6028865148704075,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 15
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.6028865148704075,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 130,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 360,
+      "eventualEntropy": 5.241191510199107,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.241191510199107,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 131,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 38,
+      "cycleStates": 131,
+      "largestCycle": 20,
+      "largestBasin": 760,
+      "eventualEntropy": 5.64455289140813,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 3,
+          "cycles": 35
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.64455289140813,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 132,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 124,
+      "cycleStates": 124,
+      "largestCycle": 1,
+      "largestBasin": 121,
+      "eventualEntropy": 6.009306062710677,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 124
+        }
+      ],
+      "entropyAt32": 6.009306062710677,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 133,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 73,
+      "cycleStates": 158,
+      "largestCycle": 6,
+      "largestBasin": 57,
+      "eventualEntropy": 5.6410508643117465,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 18
+        },
+        {
+          "length": 2,
+          "cycles": 40
+        },
+        {
+          "length": 3,
+          "cycles": 10
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.641050864311745,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 134,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 134,
+      "largestCycle": 10,
+      "largestBasin": 185,
+      "eventualEntropy": 6.639779061561063,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.639779061561063,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 135,
+      "n": 10,
+      "maxDepth": 46,
+      "cycleCount": 6,
+      "cycleStates": 38,
+      "largestCycle": 15,
+      "largestBasin": 420,
+      "eventualEntropy": 5.142264346894173,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.054529880806663,
+      "additionalLoss": 0.9122655339124899
+    },
+    {
+      "rule": 136,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 2,
+      "cycleStates": 2,
+      "largestCycle": 1,
+      "largestBasin": 1023,
+      "eventualEntropy": 0.011173818721219527,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 0.011173818721219527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 137,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 15,
+      "cycleStates": 131,
+      "largestCycle": 25,
+      "largestBasin": 270,
+      "eventualEntropy": 6.434956225046416,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 25,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.434956225046412,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 138,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 31,
+      "cycleStates": 277,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 7.911145832492394,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 26
+        }
+      ],
+      "entropyAt32": 7.911145832492394,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 139,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 140,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 124,
+      "cycleStates": 124,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.780106236246086,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 124
+        }
+      ],
+      "entropyAt32": 6.780106236246086,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 141,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 18,
+      "cycleStates": 18,
+      "largestCycle": 1,
+      "largestBasin": 196,
+      "eventualEntropy": 3.763454688820455,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 18
+        }
+      ],
+      "entropyAt32": 3.763454688820455,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 142,
+      "n": 10,
+      "maxDepth": 3,
+      "cycleCount": 30,
+      "cycleStates": 244,
+      "largestCycle": 10,
+      "largestBasin": 140,
+      "eventualEntropy": 7.229976195967066,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 22
+        }
+      ],
+      "entropyAt32": 7.229976195967066,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 143,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 19,
+      "cycleStates": 148,
+      "largestCycle": 10,
+      "largestBasin": 330,
+      "eventualEntropy": 6.3422961452023765,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.3422961452023765,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 144,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 360,
+      "eventualEntropy": 5.241191510199107,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.241191510199107,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 145,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 38,
+      "cycleStates": 131,
+      "largestCycle": 20,
+      "largestBasin": 760,
+      "eventualEntropy": 5.644552891408131,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 3,
+          "cycles": 35
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.64455289140813,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 146,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 27,
+      "cycleStates": 82,
+      "largestCycle": 6,
+      "largestBasin": 84,
+      "eventualEntropy": 5.910109777903252,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 15
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.910109777903253,
+      "additionalLoss": 8.881784197001252e-16
+    },
+    {
+      "rule": 147,
+      "n": 10,
+      "maxDepth": 10,
+      "cycleCount": 18,
+      "cycleStates": 121,
+      "largestCycle": 30,
+      "largestBasin": 164,
+      "eventualEntropy": 6.181266521126745,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 4,
+          "cycles": 15
+        },
+        {
+          "length": 30,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.181266521126745,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 148,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 134,
+      "largestCycle": 10,
+      "largestBasin": 185,
+      "eventualEntropy": 6.639779061561063,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.639779061561063,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 149,
+      "n": 10,
+      "maxDepth": 46,
+      "cycleCount": 6,
+      "cycleStates": 38,
+      "largestCycle": 15,
+      "largestBasin": 420,
+      "eventualEntropy": 5.142264346894173,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.054529880806662,
+      "additionalLoss": 0.912265533912489
+    },
+    {
+      "rule": 150,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 184,
+      "cycleStates": 1024,
+      "largestCycle": 6,
+      "largestBasin": 6,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 3,
+          "cycles": 20
+        },
+        {
+          "length": 6,
+          "cycles": 160
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 151,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 28,
+      "cycleStates": 123,
+      "largestCycle": 6,
+      "largestBasin": 142,
+      "eventualEntropy": 6.030404859908305,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 4,
+          "cycles": 15
+        },
+        {
+          "length": 6,
+          "cycles": 10
+        }
+      ],
+      "entropyAt32": 6.030404859908305,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 152,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 500,
+      "eventualEntropy": 5.162845030560473,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.162845030560473,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 153,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 10,
+      "cycleStates": 256,
+      "largestCycle": 30,
+      "largestBasin": 120,
+      "eventualEntropy": 8,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 8
+        }
+      ],
+      "entropyAt32": 8,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 154,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 62,
+      "cycleStates": 992,
+      "largestCycle": 40,
+      "largestBasin": 40,
+      "eventualEntropy": 9.936762805173668,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        },
+        {
+          "length": 20,
+          "cycles": 30
+        },
+        {
+          "length": 40,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 9.936762805173668,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 155,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 22,
+      "cycleStates": 201,
+      "largestCycle": 10,
+      "largestBasin": 120,
+      "eventualEntropy": 7.261905274573811,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        }
+      ],
+      "entropyAt32": 7.261905274573811,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 156,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 34,
+      "cycleStates": 64,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 4.975344897469842,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 2,
+          "cycles": 30
+        }
+      ],
+      "entropyAt32": 4.975344897469842,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 157,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 33,
+      "cycleStates": 63,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 4.890303341500658,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 2,
+          "cycles": 30
+        }
+      ],
+      "entropyAt32": 4.890303341500658,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 158,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 134,
+      "largestCycle": 10,
+      "largestBasin": 185,
+      "eventualEntropy": 6.639779061561065,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.639779061561065,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 159,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 18,
+      "cycleStates": 133,
+      "largestCycle": 10,
+      "largestBasin": 200,
+      "eventualEntropy": 6.373553406760598,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.373553406760598,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 160,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 3,
+      "cycleStates": 4,
+      "largestCycle": 2,
+      "largestBasin": 961,
+      "eventualEntropy": 0.4012446486254293,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.4012446486254293,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 161,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 27,
+      "cycleStates": 83,
+      "largestCycle": 6,
+      "largestBasin": 100,
+      "eventualEntropy": 5.856171261875448,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 16
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.856171261875447,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 162,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.672695145269545,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.672695145269545,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 163,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 6,
+      "cycleStates": 43,
+      "largestCycle": 20,
+      "largestBasin": 480,
+      "eventualEntropy": 5.064540170993904,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.064540170993904,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 164,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 52,
+      "cycleStates": 77,
+      "largestCycle": 6,
+      "largestBasin": 336,
+      "eventualEntropy": 4.360785153974858,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 47
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 4.360785153974858,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 165,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 46,
+      "cycleStates": 256,
+      "largestCycle": 6,
+      "largestBasin": 24,
+      "eventualEntropy": 8,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 3,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 40
+        }
+      ],
+      "entropyAt32": 8,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 166,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 62,
+      "cycleStates": 992,
+      "largestCycle": 40,
+      "largestBasin": 40,
+      "eventualEntropy": 9.936762805173668,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        },
+        {
+          "length": 20,
+          "cycles": 30
+        },
+        {
+          "length": 40,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 9.936762805173668,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 167,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 19,
+      "cycleStates": 276,
+      "largestCycle": 20,
+      "largestBasin": 125,
+      "eventualEntropy": 7.851088263200959,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 20,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 7.851088263200959,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 168,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 901,
+      "eventualEntropy": 1.3636129399140642,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 1.3636129399140642,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 169,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 18,
+      "cycleStates": 548,
+      "largestCycle": 205,
+      "largestBasin": 430,
+      "eventualEntropy": 8.93541467257688,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 205,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 8.935414672576881,
+      "additionalLoss": 1.7763568394002505e-15
+    },
+    {
+      "rule": 170,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 108,
+      "cycleStates": 1024,
+      "largestCycle": 10,
+      "largestBasin": 10,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 6
+        },
+        {
+          "length": 10,
+          "cycles": 99
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 171,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 48,
+      "cycleStates": 443,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 8.388982851850496,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 42
+        }
+      ],
+      "entropyAt32": 8.388982851850496,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 172,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 52,
+      "cycleStates": 92,
+      "largestCycle": 10,
+      "largestBasin": 54,
+      "eventualEntropy": 5.504718551888009,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 47
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.504718551888009,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 173,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 14,
+      "cycleStates": 151,
+      "largestCycle": 30,
+      "largestBasin": 170,
+      "eventualEntropy": 6.891544869678805,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 6.891544869678805,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 174,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 31,
+      "cycleStates": 277,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 7.911145832492393,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 26
+        }
+      ],
+      "entropyAt32": 7.911145832492393,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 175,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 14,
+      "cycleStates": 121,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.75,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.75,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 176,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.672695145269545,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.672695145269545,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 177,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 6,
+      "cycleStates": 43,
+      "largestCycle": 20,
+      "largestBasin": 480,
+      "eventualEntropy": 5.064540170993904,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        },
+        {
+          "length": 20,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.064540170993904,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 178,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 63,
+      "cycleStates": 124,
+      "largestCycle": 2,
+      "largestBasin": 242,
+      "eventualEntropy": 5.9952317950620415,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 5.9952317950620415,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 179,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 62,
+      "cycleStates": 123,
+      "largestCycle": 2,
+      "largestBasin": 242,
+      "eventualEntropy": 5.9932786700620415,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 61
+        }
+      ],
+      "entropyAt32": 5.9932786700620415,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 180,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 62,
+      "cycleStates": 992,
+      "largestCycle": 40,
+      "largestBasin": 40,
+      "eventualEntropy": 9.936762805173668,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        },
+        {
+          "length": 20,
+          "cycles": 30
+        },
+        {
+          "length": 40,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 9.936762805173668,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 181,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 19,
+      "cycleStates": 276,
+      "largestCycle": 20,
+      "largestBasin": 125,
+      "eventualEntropy": 7.851088263200959,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 20,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 7.851088263200959,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 182,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 27,
+      "cycleStates": 82,
+      "largestCycle": 6,
+      "largestBasin": 84,
+      "eventualEntropy": 5.910109777903253,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 15
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.910109777903253,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 183,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 26,
+      "cycleStates": 81,
+      "largestCycle": 6,
+      "largestBasin": 134,
+      "eventualEntropy": 5.6068451667483705,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 15
+        },
+        {
+          "length": 4,
+          "cycles": 5
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 5.606845166748373,
+      "additionalLoss": 2.6645352591003757e-15
+    },
+    {
+      "rule": 184,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 29,
+      "cycleStates": 244,
+      "largestCycle": 10,
+      "largestBasin": 252,
+      "eventualEntropy": 6.553984826293383,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 22
+        }
+      ],
+      "entropyAt32": 6.553984826293383,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 185,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 17,
+      "cycleStates": 138,
+      "largestCycle": 10,
+      "largestBasin": 210,
+      "eventualEntropy": 6.253197838814571,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.253197838814571,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 186,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.672695145269545,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.672695145269545,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 187,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 15,
+      "cycleStates": 123,
+      "largestCycle": 10,
+      "largestBasin": 150,
+      "eventualEntropy": 6.778153111246088,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.778153111246088,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 188,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 500,
+      "eventualEntropy": 5.162845030560472,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.162845030560472,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 189,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 190,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 360,
+      "eventualEntropy": 5.241191510199108,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.241191510199108,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 191,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 540,
+      "eventualEntropy": 4.850405485516749,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 4.850405485516749,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 192,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 2,
+      "cycleStates": 2,
+      "largestCycle": 1,
+      "largestBasin": 1023,
+      "eventualEntropy": 0.011173818721219527,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 0.011173818721219527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 193,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 15,
+      "cycleStates": 131,
+      "largestCycle": 25,
+      "largestBasin": 270,
+      "eventualEntropy": 6.434956225046416,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 2
+        },
+        {
+          "length": 25,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 6.434956225046411,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 194,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 500,
+      "eventualEntropy": 5.162845030560473,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.162845030560473,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 195,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 10,
+      "cycleStates": 256,
+      "largestCycle": 30,
+      "largestBasin": 120,
+      "eventualEntropy": 8,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 8
+        }
+      ],
+      "entropyAt32": 8,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 196,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 124,
+      "cycleStates": 124,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.780106236246086,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 124
+        }
+      ],
+      "entropyAt32": 6.780106236246086,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 197,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 18,
+      "cycleStates": 18,
+      "largestCycle": 1,
+      "largestBasin": 196,
+      "eventualEntropy": 3.763454688820455,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 18
+        }
+      ],
+      "entropyAt32": 3.763454688820455,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 198,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 34,
+      "cycleStates": 64,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 4.975344897469843,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 2,
+          "cycles": 30
+        }
+      ],
+      "entropyAt32": 4.975344897469843,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 199,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 33,
+      "cycleStates": 63,
+      "largestCycle": 2,
+      "largestBasin": 196,
+      "eventualEntropy": 4.890303341500658,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 2,
+          "cycles": 30
+        }
+      ],
+      "entropyAt32": 4.890303341500658,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 200,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 277,
+      "cycleStates": 277,
+      "largestCycle": 1,
+      "largestBasin": 123,
+      "eventualEntropy": 6.992420492310653,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 277
+        }
+      ],
+      "entropyAt32": 6.992420492310653,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 201,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 221,
+      "cycleStates": 321,
+      "largestCycle": 2,
+      "largestBasin": 19,
+      "eventualEntropy": 7.661567905206474,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 121
+        },
+        {
+          "length": 2,
+          "cycles": 100
+        }
+      ],
+      "entropyAt32": 7.661567905206474,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 202,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 52,
+      "cycleStates": 92,
+      "largestCycle": 10,
+      "largestBasin": 54,
+      "eventualEntropy": 5.504718551888012,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 47
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.504718551888012,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 203,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 36,
+      "eventualEntropy": 5.26259119897882,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 5.26259119897882,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 204,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 1024,
+      "cycleStates": 1024,
+      "largestCycle": 1,
+      "largestBasin": 1,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1024
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 205,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 443,
+      "cycleStates": 443,
+      "largestCycle": 1,
+      "largestBasin": 11,
+      "eventualEntropy": 8.490223467155875,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 443
+        }
+      ],
+      "entropyAt32": 8.490223467155875,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 206,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 124,
+      "cycleStates": 124,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.780106236246088,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 124
+        }
+      ],
+      "entropyAt32": 6.780106236246088,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 207,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 123,
+      "cycleStates": 123,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.778153111246088,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 123
+        }
+      ],
+      "entropyAt32": 6.778153111246088,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 208,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 31,
+      "cycleStates": 277,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 7.911145832492394,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 26
+        }
+      ],
+      "entropyAt32": 7.911145832492394,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 209,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 210,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 62,
+      "cycleStates": 992,
+      "largestCycle": 40,
+      "largestBasin": 40,
+      "eventualEntropy": 9.936762805173668,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        },
+        {
+          "length": 20,
+          "cycles": 30
+        },
+        {
+          "length": 40,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 9.936762805173668,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 211,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 22,
+      "cycleStates": 201,
+      "largestCycle": 10,
+      "largestBasin": 120,
+      "eventualEntropy": 7.261905274573811,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 19
+        }
+      ],
+      "entropyAt32": 7.261905274573811,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 212,
+      "n": 10,
+      "maxDepth": 3,
+      "cycleCount": 30,
+      "cycleStates": 244,
+      "largestCycle": 10,
+      "largestBasin": 140,
+      "eventualEntropy": 7.229976195967066,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 22
+        }
+      ],
+      "entropyAt32": 7.229976195967066,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 213,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 19,
+      "cycleStates": 148,
+      "largestCycle": 10,
+      "largestBasin": 330,
+      "eventualEntropy": 6.3422961452023765,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 13
+        }
+      ],
+      "entropyAt32": 6.3422961452023765,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 214,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 19,
+      "cycleStates": 134,
+      "largestCycle": 10,
+      "largestBasin": 185,
+      "eventualEntropy": 6.639779061561065,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.639779061561065,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 215,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 18,
+      "cycleStates": 133,
+      "largestCycle": 10,
+      "largestBasin": 200,
+      "eventualEntropy": 6.3735534067606,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.3735534067606,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 216,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 52,
+      "cycleStates": 92,
+      "largestCycle": 10,
+      "largestBasin": 54,
+      "eventualEntropy": 5.504718551888012,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 47
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.504718551888012,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 217,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 36,
+      "eventualEntropy": 5.26259119897882,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 5.26259119897882,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 218,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 52,
+      "cycleStates": 77,
+      "largestCycle": 6,
+      "largestBasin": 336,
+      "eventualEntropy": 4.360785153974858,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 47
+        },
+        {
+          "length": 6,
+          "cycles": 5
+        }
+      ],
+      "entropyAt32": 4.360785153974858,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 219,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 504,
+      "eventualEntropy": 3.2135523447157848,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 3.2135523447157848,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 220,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 124,
+      "cycleStates": 124,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.780106236246088,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 124
+        }
+      ],
+      "entropyAt32": 6.780106236246088,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 221,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 123,
+      "cycleStates": 123,
+      "largestCycle": 1,
+      "largestBasin": 16,
+      "eventualEntropy": 6.778153111246088,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 123
+        }
+      ],
+      "entropyAt32": 6.778153111246088,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 222,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 124,
+      "cycleStates": 124,
+      "largestCycle": 1,
+      "largestBasin": 121,
+      "eventualEntropy": 6.009306062710684,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 124
+        }
+      ],
+      "entropyAt32": 6.009306062710684,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 223,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 123,
+      "cycleStates": 123,
+      "largestCycle": 1,
+      "largestBasin": 277,
+      "eventualEntropy": 5.076450517667083,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 123
+        }
+      ],
+      "entropyAt32": 5.076450517667083,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 224,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 901,
+      "eventualEntropy": 1.3636129399140642,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 1.3636129399140642,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 225,
+      "n": 10,
+      "maxDepth": 17,
+      "cycleCount": 18,
+      "cycleStates": 548,
+      "largestCycle": 205,
+      "largestBasin": 430,
+      "eventualEntropy": 8.93541467257688,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 205,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 8.935414672576881,
+      "additionalLoss": 1.7763568394002505e-15
+    },
+    {
+      "rule": 226,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 29,
+      "cycleStates": 244,
+      "largestCycle": 10,
+      "largestBasin": 252,
+      "eventualEntropy": 6.553984826293383,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 22
+        }
+      ],
+      "entropyAt32": 6.553984826293383,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 227,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 17,
+      "cycleStates": 138,
+      "largestCycle": 10,
+      "largestBasin": 210,
+      "eventualEntropy": 6.253197838814571,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 12
+        }
+      ],
+      "entropyAt32": 6.253197838814571,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 228,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 52,
+      "cycleStates": 92,
+      "largestCycle": 10,
+      "largestBasin": 54,
+      "eventualEntropy": 5.504718551888009,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 47
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.504718551888009,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 229,
+      "n": 10,
+      "maxDepth": 6,
+      "cycleCount": 14,
+      "cycleStates": 151,
+      "largestCycle": 30,
+      "largestBasin": 170,
+      "eventualEntropy": 6.891544869678805,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 10
+        },
+        {
+          "length": 15,
+          "cycles": 1
+        },
+        {
+          "length": 30,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 6.891544869678805,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 230,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 500,
+      "eventualEntropy": 5.162845030560472,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.162845030560472,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 231,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 240,
+      "eventualEntropy": 5.439497069467397,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.439497069467397,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 232,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 123,
+      "cycleStates": 124,
+      "largestCycle": 2,
+      "largestBasin": 121,
+      "eventualEntropy": 5.9952317950620415,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 122
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 5.9952317950620415,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 233,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 27,
+      "cycleStates": 28,
+      "largestCycle": 2,
+      "largestBasin": 727,
+      "eventualEntropy": 1.9779837643714044,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 26
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 1.9779837643714044,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 234,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 901,
+      "eventualEntropy": 1.3636129399140642,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 1.3636129399140642,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 235,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 4,
+      "cycleStates": 18,
+      "largestCycle": 10,
+      "largestBasin": 1007,
+      "eventualEntropy": 0.18976669552457798,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.18976669552457798,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 236,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 277,
+      "cycleStates": 277,
+      "largestCycle": 1,
+      "largestBasin": 123,
+      "eventualEntropy": 6.992420492310652,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 277
+        }
+      ],
+      "entropyAt32": 6.992420492310652,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 237,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 46,
+      "cycleStates": 46,
+      "largestCycle": 1,
+      "largestBasin": 514,
+      "eventualEntropy": 3.2296440344659816,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 46
+        }
+      ],
+      "entropyAt32": 3.2296440344659816,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 238,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 2,
+      "cycleStates": 2,
+      "largestCycle": 1,
+      "largestBasin": 1023,
+      "eventualEntropy": 0.011173818721219527,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 0.011173818721219527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 239,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 1024,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 240,
+      "n": 10,
+      "maxDepth": 0,
+      "cycleCount": 108,
+      "cycleStates": 1024,
+      "largestCycle": 10,
+      "largestBasin": 10,
+      "eventualEntropy": 10,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 6
+        },
+        {
+          "length": 10,
+          "cycles": 99
+        }
+      ],
+      "entropyAt32": 10,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 241,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 48,
+      "cycleStates": 443,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 8.388982851850498,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 4
+        },
+        {
+          "length": 10,
+          "cycles": 42
+        }
+      ],
+      "entropyAt32": 8.388982851850498,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 242,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.672695145269545,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.672695145269545,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 243,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 15,
+      "cycleStates": 123,
+      "largestCycle": 10,
+      "largestBasin": 150,
+      "eventualEntropy": 6.778153111246088,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.778153111246088,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 244,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 31,
+      "cycleStates": 277,
+      "largestCycle": 10,
+      "largestBasin": 80,
+      "eventualEntropy": 7.911145832492393,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 3
+        },
+        {
+          "length": 10,
+          "cycles": 26
+        }
+      ],
+      "entropyAt32": 7.911145832492393,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 245,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 14,
+      "cycleStates": 121,
+      "largestCycle": 10,
+      "largestBasin": 160,
+      "eventualEntropy": 6.75,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 6.75,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 246,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 7,
+      "cycleStates": 47,
+      "largestCycle": 10,
+      "largestBasin": 360,
+      "eventualEntropy": 5.241191510199108,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 5.241191510199108,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 247,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 6,
+      "cycleStates": 46,
+      "largestCycle": 10,
+      "largestBasin": 540,
+      "eventualEntropy": 4.850405485516749,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 4
+        }
+      ],
+      "entropyAt32": 4.850405485516749,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 248,
+      "n": 10,
+      "maxDepth": 8,
+      "cycleCount": 16,
+      "cycleStates": 124,
+      "largestCycle": 10,
+      "largestBasin": 901,
+      "eventualEntropy": 1.3636129399140642,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 2
+        },
+        {
+          "length": 10,
+          "cycles": 11
+        }
+      ],
+      "entropyAt32": 1.3636129399140642,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 249,
+      "n": 10,
+      "maxDepth": 7,
+      "cycleCount": 4,
+      "cycleStates": 18,
+      "largestCycle": 10,
+      "largestBasin": 1007,
+      "eventualEntropy": 0.18976669552457798,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 1
+        },
+        {
+          "length": 10,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.18976669552457798,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 250,
+      "n": 10,
+      "maxDepth": 4,
+      "cycleCount": 3,
+      "cycleStates": 4,
+      "largestCycle": 2,
+      "largestBasin": 961,
+      "eventualEntropy": 0.4012446486254293,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.4012446486254293,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 251,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 2,
+      "cycleStates": 3,
+      "largestCycle": 2,
+      "largestBasin": 1022,
+      "eventualEntropy": 0.022346260236084953,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0.022346260236084953,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 252,
+      "n": 10,
+      "maxDepth": 9,
+      "cycleCount": 2,
+      "cycleStates": 2,
+      "largestCycle": 1,
+      "largestBasin": 1023,
+      "eventualEntropy": 0.011173818721219527,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 0.011173818721219527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 253,
+      "n": 10,
+      "maxDepth": 2,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 1024,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 254,
+      "n": 10,
+      "maxDepth": 5,
+      "cycleCount": 2,
+      "cycleStates": 2,
+      "largestCycle": 1,
+      "largestBasin": 1023,
+      "eventualEntropy": 0.011173818721219527,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 0.011173818721219527,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 255,
+      "n": 10,
+      "maxDepth": 1,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 1024,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    }
+  ],
+  "cases": [
+    {
+      "rule": 0,
+      "n": 16,
+      "maxDepth": 1,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 65536,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 0,
+      "n": 17,
+      "maxDepth": 1,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 131072,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 30,
+      "n": 16,
+      "maxDepth": 287,
+      "cycleCount": 9,
+      "cycleStates": 10291,
+      "largestCycle": 6016,
+      "largestBasin": 32496,
+      "eventualEntropy": 12.92479894459974,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 3
+        },
+        {
+          "length": 8,
+          "cycles": 1
+        },
+        {
+          "length": 40,
+          "cycles": 3
+        },
+        {
+          "length": 4144,
+          "cycles": 1
+        },
+        {
+          "length": 6016,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 14.479553595758222,
+      "additionalLoss": 1.5547546511584827
+    },
+    {
+      "rule": 30,
+      "n": 17,
+      "maxDepth": 362,
+      "cycleCount": 7,
+      "cycleStates": 13805,
+      "largestCycle": 10846,
+      "largestBasin": 125375,
+      "eventualEntropy": 13.455287560627333,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 17,
+          "cycles": 1
+        },
+        {
+          "length": 136,
+          "cycles": 1
+        },
+        {
+          "length": 306,
+          "cycles": 1
+        },
+        {
+          "length": 867,
+          "cycles": 1
+        },
+        {
+          "length": 1632,
+          "cycles": 1
+        },
+        {
+          "length": 10846,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 15.668780750242478,
+      "additionalLoss": 2.2134931896151446
+    },
+    {
+      "rule": 54,
+      "n": 16,
+      "maxDepth": 32,
+      "cycleCount": 133,
+      "cycleStates": 1269,
+      "largestCycle": 40,
+      "largestBasin": 6432,
+      "eventualEntropy": 9.145617318814642,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 4,
+          "cycles": 94
+        },
+        {
+          "length": 6,
+          "cycles": 4
+        },
+        {
+          "length": 8,
+          "cycles": 2
+        },
+        {
+          "length": 14,
+          "cycles": 8
+        },
+        {
+          "length": 16,
+          "cycles": 6
+        },
+        {
+          "length": 40,
+          "cycles": 16
+        }
+      ],
+      "entropyAt32": 9.14561731881464,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 54,
+      "n": 17,
+      "maxDepth": 39,
+      "cycleCount": 124,
+      "cycleStates": 1157,
+      "largestCycle": 289,
+      "largestBasin": 9877,
+      "eventualEntropy": 8.495362762899436,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 4,
+          "cycles": 119
+        },
+        {
+          "length": 51,
+          "cycles": 2
+        },
+        {
+          "length": 289,
+          "cycles": 2
+        }
+      ],
+      "entropyAt32": 8.562763690154252,
+      "additionalLoss": 0.06740092725481617
+    },
+    {
+      "rule": 90,
+      "n": 16,
+      "maxDepth": 8,
+      "cycleCount": 1,
+      "cycleStates": 1,
+      "largestCycle": 1,
+      "largestBasin": 65536,
+      "eventualEntropy": 0,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 0,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 90,
+      "n": 17,
+      "maxDepth": 1,
+      "cycleCount": 4404,
+      "cycleStates": 65536,
+      "largestCycle": 15,
+      "largestBasin": 30,
+      "eventualEntropy": 16,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 5,
+          "cycles": 51
+        },
+        {
+          "length": 15,
+          "cycles": 4352
+        }
+      ],
+      "entropyAt32": 16,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 110,
+      "n": 16,
+      "maxDepth": 95,
+      "cycleCount": 15,
+      "cycleStates": 285,
+      "largestCycle": 32,
+      "largestBasin": 31336,
+      "eventualEntropy": 6.31193409949074,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 2,
+          "cycles": 2
+        },
+        {
+          "length": 8,
+          "cycles": 1
+        },
+        {
+          "length": 16,
+          "cycles": 2
+        },
+        {
+          "length": 24,
+          "cycles": 6
+        },
+        {
+          "length": 32,
+          "cycles": 3
+        }
+      ],
+      "entropyAt32": 9.73079232576495,
+      "additionalLoss": 3.41885822627421
+    },
+    {
+      "rule": 110,
+      "n": 17,
+      "maxDepth": 70,
+      "cycleCount": 20,
+      "cycleStates": 817,
+      "largestCycle": 578,
+      "largestBasin": 21709,
+      "eventualEntropy": 8.396608149902159,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 1
+        },
+        {
+          "length": 7,
+          "cycles": 17
+        },
+        {
+          "length": 119,
+          "cycles": 1
+        },
+        {
+          "length": 578,
+          "cycles": 1
+        }
+      ],
+      "entropyAt32": 9.871825082025362,
+      "additionalLoss": 1.4752169321232032
+    },
+    {
+      "rule": 150,
+      "n": 16,
+      "maxDepth": 0,
+      "cycleCount": 8230,
+      "cycleStates": 65536,
+      "largestCycle": 8,
+      "largestBasin": 8,
+      "eventualEntropy": 16,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 4
+        },
+        {
+          "length": 2,
+          "cycles": 6
+        },
+        {
+          "length": 4,
+          "cycles": 60
+        },
+        {
+          "length": 8,
+          "cycles": 8160
+        }
+      ],
+      "entropyAt32": 16,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 150,
+      "n": 17,
+      "maxDepth": 0,
+      "cycleCount": 8740,
+      "cycleStates": 131072,
+      "largestCycle": 15,
+      "largestBasin": 15,
+      "eventualEntropy": 17,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 15,
+          "cycles": 8738
+        }
+      ],
+      "entropyAt32": 17,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 184,
+      "n": 16,
+      "maxDepth": 7,
+      "cycleCount": 285,
+      "cycleStates": 4412,
+      "largestCycle": 16,
+      "largestBasin": 12870,
+      "eventualEntropy": 8.948624323161468,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 2,
+          "cycles": 1
+        },
+        {
+          "length": 4,
+          "cycles": 2
+        },
+        {
+          "length": 8,
+          "cycles": 10
+        },
+        {
+          "length": 16,
+          "cycles": 270
+        }
+      ],
+      "entropyAt32": 8.948624323161468,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 184,
+      "n": 17,
+      "maxDepth": 7,
+      "cycleCount": 422,
+      "cycleStates": 7142,
+      "largestCycle": 17,
+      "largestBasin": 24310,
+      "eventualEntropy": 9.72455228625772,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 2
+        },
+        {
+          "length": 17,
+          "cycles": 420
+        }
+      ],
+      "entropyAt32": 9.72455228625772,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 204,
+      "n": 16,
+      "maxDepth": 0,
+      "cycleCount": 65536,
+      "cycleStates": 65536,
+      "largestCycle": 1,
+      "largestBasin": 1,
+      "eventualEntropy": 16,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 65536
+        }
+      ],
+      "entropyAt32": 16,
+      "additionalLoss": 0
+    },
+    {
+      "rule": 204,
+      "n": 17,
+      "maxDepth": 0,
+      "cycleCount": 131072,
+      "cycleStates": 131072,
+      "largestCycle": 1,
+      "largestBasin": 1,
+      "eventualEntropy": 17,
+      "cycleLengthHistogram": [
+        {
+          "length": 1,
+          "cycles": 131072
+        }
+      ],
+      "entropyAt32": 17,
+      "additionalLoss": 0
+    }
+  ]
+}

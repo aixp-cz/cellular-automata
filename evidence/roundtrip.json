@@ -1,0 +1,60 @@
+{
+  "result": "passed",
+  "method": "fresh ZIP extraction; npm run reproduce; comparison to original artifact hashes",
+  "numericalTests": 47,
+  "matchedArtifacts": 13,
+  "artifacts": [
+    {
+      "file": "index.html",
+      "sha256": "977bdfa964635cc768d08ef936cafebefeb864df6387b30f59bf98540b199004"
+    },
+    {
+      "file": "data/atlas.json",
+      "sha256": "a30974c1e2475dd31086f3c8aebeb5887deea3bb02c24a0edf74b654d62f41cb"
+    },
+    {
+      "file": "data/measurements.csv",
+      "sha256": "ea3c6832011a22af9613346040728a75d2c3f175758188c41c2c8e6ae61c7d67"
+    },
+    {
+      "file": "data/relations.json",
+      "sha256": "3c7ccf8f0bf28e3076c62cf2ec2b36f1d99d0f591d83bffb8a91112c8c389958"
+    },
+    {
+      "file": "data/prior.json",
+      "sha256": "bc789c0e5363518502d84713fa4c7b391169cb07928dd21d854be1fe16a3ee8a"
+    },
+    {
+      "file": "data/prior.csv",
+      "sha256": "fb3f45e949c721b5ebcddb65f6d941b5754d3e6cd0b7d93b49789abd02ec21eb"
+    },
+    {
+      "file": "data/horizon.json",
+      "sha256": "d022b79d7f36b7687f055be6cf9d5a0bb1058c80d6c97bb8f42ab733c8496cf6"
+    },
+    {
+      "file": "src/core.cjs",
+      "sha256": "0a25b53e49c1b1061c4c5721d8b8673dfbae50347f1a45de82428e4a41ebd963"
+    },
+    {
+      "file": "src/algebra.cjs",
+      "sha256": "e5e216f729ac88db3ff03e32be91048503b93a53ced3e1b6f1d99960c5c57653"
+    },
+    {
+      "file": "src/relations.cjs",
+      "sha256": "472131a90a747cbe8562ba400f74bb6a3899423aeead6423f64c8231f34aca6c"
+    },
+    {
+      "file": "src/prior.cjs",
+      "sha256": "04fcdae0fbd4e6b31487020eef1f905abaf4c89a4ebb52ff04a3ea868cca4a8a"
+    },
+    {
+      "file": "src/graph.cjs",
+      "sha256": "fbc2447a9ecf18ba1fde01ae7551c4b94b4d27df94b3eeea7a49e599c7ac6b64"
+    },
+    {
+      "file": "src/code-distance.cjs",
+      "sha256": "592cea05d57931d0d6df5fa445353b5bd30dbb285925cd39466e4511924ac9a1"
+    }
+  ]
+}

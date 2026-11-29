@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="cs">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Přesná laboratoř paměti a ztráty informace v malých deterministických světech. Funguje offline.">
+  <title>Atlas ztracených minulostí</title>
+  <style>/*__STYLE__*/</style>
+</head>
+<body>
+<a class="skip" href="#laborator-title">Přejít k laboratoři</a>
+<header class="masthead">
+  <a href="index.html" class="wordmark"><span class="mark" aria-hidden="true">◉</span> MALÉ SVĚTY</a>
+  <nav aria-label="Obsah"><a href="index.html">Průvodce</a><a href="#laborator">Laboratoř</a><a href="#atlas">256 pravidel</a><a href="#metoda">Jak to víme</a></nav>
+  <span class="edition">EXPERIMENT 001 / 2026</span>
+</header>
+<main>
+  <section class="intro">
+    <div>
+      <p class="eyebrow">DETERMINISMUS · INFORMACE · ZAPOMÍNÁNÍ</p>
+      <h1>Atlas ztracených<br><em>minulostí.</em></h1>
+      <p class="lede">Svět může zapomenout každý jednotlivý bit.<br>A přesto si téměř všechno pamatovat.</p>
+      <p class="intro-note">Prozkoumejte, co zůstane z minulosti, když znáte přesná pravidla i celý současný stav. Žádná náhoda v pravidlech. Jen překvapivá geometrie paměti.</p>
+    </div>
+    <aside class="opening-case">
+      <span class="eyebrow">STEJNÉ PRAVIDLO. JEDNA BUŇKA NAVÍC.</span>
+      <div class="compare-mini"><span>16 buněk</span><span class="mini-line gone" aria-hidden="true"></span><strong>0 bitů</strong></div>
+      <div class="compare-mini"><span>17 buněk</span><span class="mini-line kept" aria-hidden="true"></span><strong>16 bitů</strong></div>
+      <p>Pravidlo 90, po 8 krocích.<br>Změní se velikost světa. Změní se jeho schopnost zapomínat.</p>
+      <a href="#laborator" class="text-link">Podívat se dovnitř <span aria-hidden="true">↘</span></a>
+    </aside>
+  </section>
+
+  <section id="laborator" class="lab">
+    <div class="section-heading"><div><p class="eyebrow">01 / PŘÍSTROJ</p><h2 id="laborator-title" tabindex="-1">Co si svět ještě pamatuje?</h2></div><span class="tag">PŘESNÝ VÝČET VŠECH POČÁTKŮ</span></div>
+    <div class="presets" role="group" aria-label="Připravené experimenty">
+      <button type="button" data-preset="forget">16 buněk · úplné zapomnění</button>
+      <button type="button" data-preset="relations" class="active">17 buněk · paměť vztahů</button>
+      <button type="button" data-preset="reversible">150 · vratný svět</button>
+      <button type="button" data-preset="unequal">110 · nerovné minulosti</button>
+      <button type="button" data-preset="hidden">90 · paměť čtveřic</button>
+      <button type="button" data-preset="traffic">184 · globální parita</button>
+    </div>
+    <div class="controls">
+      <div><label for="rule">Pravidlo</label><input id="rule" type="number" min="0" max="255" step="1" value="90" required></div>
+      <div><label for="length">Buněk v prstenci</label><select id="length"></select></div>
+      <div class="time-control"><label for="time">Čas <output for="time" id="time-value">8</output></label><input id="time" type="range" min="0" max="32" value="8"><div class="range-label"><span>počátek</span><span>32 kroků</span></div></div>
+      <div class="rule-legend"><span class="small-label">LOKÁLNÍ PŘEDPIS</span><div id="truth" role="group" aria-label="Pravdivostní tabulka"></div></div>
+    </div>
+    <p id="error" role="alert" hidden></p>
+    <div class="lab-columns">
+      <div class="world-panel">
+        <div class="panel-header"><h3>Jedna z možných historií</h3><span class="mono" id="world-label">r90 / n17</span></div>
+        <p class="hint">Změňte počáteční buňky kliknutím. Levý a pravý okraj jsou spojeny.</p>
+        <div class="seed-scroll"><div id="seed" class="bit-strip" role="group" aria-label="Počáteční konfigurace"></div></div>
+        <div class="seed-actions"><button type="button" id="single">Jediná jednička</button><button type="button" id="random">Jiný počátek</button><code id="seed-code"></code></div>
+        <figure class="trajectory-figure">
+          <canvas id="trajectory" width="720" height="470" role="img" aria-describedby="trajectory-caption"></canvas>
+          <figcaption id="trajectory-caption">Čas plyne dolů. Zvýrazněný řádek je vybraný současný stav. Obrázek ukazuje jednu historii, nikoli celý soubor možností.</figcaption>
+        </figure>
+        <details><summary>Číst historii jako bity</summary><div class="table-scroll"><table id="trajectory-table"><caption>Jedna trajektorie; buňka 1 je vlevo</caption><thead><tr><th scope="col">Krok</th><th scope="col">Konfigurace</th></tr></thead><tbody></tbody></table></div></details>
+      </div>
+      <div class="memory-panel">
+        <div class="panel-header"><h3>Účet paměti</h3><span id="compute-status" class="status" role="status">Připravuji měření</span></div>
+        <p class="hint">Zde počítáme všechny možné počátky se stejnou pravděpodobností.</p>
+        <div class="metrics">
+          <div class="main-metric"><span>Zachovaná informace o počátku</span><strong><span id="retained">—</span><small> bitů</small></strong><span id="retained-detail"></span></div>
+          <div class="minor-metrics"><div><span>Ztraceno</span><strong id="lost">—</strong><small>bitů</small></div><div><span>Dosažitelných stavů</span><strong id="support">—</strong><small id="support-detail"></small></div></div>
+        </div>
+        <figure class="entropy-figure"><svg id="entropy-chart" viewBox="0 0 640 260" role="img" aria-labelledby="entropy-title entropy-desc"><title id="entropy-title">Zachovaná informace v čase</title><desc id="entropy-desc"></desc></svg><figcaption id="chart-caption">H(Xₜ) v bitech. Tabulka níže obsahuje stejné hodnoty.</figcaption></figure>
+        <div class="observable-memory"><h4>Co konkrétně lze vyčíst z přítomnosti?</h4><div class="memory-row"><span>Původní první bit</span><meter id="bit-memory" min="0" max="1" value="0" aria-label="Paměť původního prvního bitu"></meter><strong id="bit-value">—</strong></div><div class="memory-row"><span>XOR prvních dvou bitů</span><meter id="xor-memory" min="0" max="1" value="1" aria-label="Paměť XOR prvních dvou původních bitů"></meter><strong id="xor-value">—</strong></div><p class="hint">Vzájemná informace s celým současným stavem, 0 až 1 bit. Nula znamená, že tuto vlastnost počátku nelze zjistit lépe než náhodným tipem.</p></div>
+        <details><summary>Číselná měření po jednotlivých krocích</summary><div class="table-scroll"><table id="entropy-table"><caption>Přesné počty; numericky vyhodnocená Shannonova entropie</caption><thead><tr><th scope="col">t</th><th scope="col">H [bit]</th><th scope="col">Stavy</th><th scope="col">První bit [bit]</th><th scope="col">XOR [bit]</th></tr></thead><tbody></tbody></table></div></details>
+      </div>
+    </div>
+    <div class="forensics">
+      <div class="forensics-intro"><p class="eyebrow">OBRÁTIT ŠIPKU ČASU</p><h3>Najděte minulost.</h3><p>Vybraný řádek už znáte.<br>Znáte i pravidlo. Stačí to?</p><label class="witness"><input id="witness" type="checkbox"><span>Prozradit první původní bit: <strong id="witness-value">1</strong></span></label><p class="hint">Tento bit přichází zvenčí. Neodvozujeme ho ze současnosti.</p></div>
+      <div class="forensics-results"><div class="past-count"><strong id="past-count">—</strong><span id="past-caption">možných počátků pro tento konkrétní stav</span></div><p id="past-explanation"></p><div id="past-list" role="group" aria-label="Příklady slučitelných minulostí"></div><p id="past-more" class="hint"></p><div class="known"><span>Jisté původní buňky</span><code id="known-bits">—</code><p class="hint">Otazník znamená, že se slučitelné minulosti v této buňce liší.</p></div></div>
+    </div>
+    <details class="relations-panel" id="anatomy">
+      <summary>Paměť má tvar: které vztahy přežily?</summary>
+      <div class="relations-layout">
+        <div><p class="eyebrow">DRUHÝ EXPERIMENT / BEZ VNĚJŠÍHO SVĚDKA</p><h3>Co umí přítomnost zodpovědět bez jediné chyby?</h3><p>Ptáme se na XOR vybraných původních buněk. Některé takové otázky lze z přítomnosti vždy přesně zodpovědět. Jiné jen částečně, nebo vůbec.</p><div class="relation-stats"><div><span>Nezávislých čitelných XOR otázek</span><strong id="relation-dimension">—</strong></div><div><span>Nejmenší počet buněk v takové otázce</span><strong id="relation-order">—</strong></div></div><p id="relation-explanation" class="hint"></p><details><summary>Jedna báze všech čitelných XOR otázek</summary><ol id="relation-basis"></ol><p class="hint">XOR kombinace těchto nezávislých otázek tvoří všechny dokonale čitelné parity. Zvolená báze nemusí obsahovat otázku s nejmenším počtem buněk; minimum počítáme ze všech kombinací.</p></details><details><summary>Počty otázek podle počtu původních buněk</summary><table id="relation-table"><caption>Prázdnou, konstantní otázku nepočítáme</caption><thead><tr><th scope="col">Buněk v XOR</th><th scope="col">Čitelných otázek</th></tr></thead><tbody></tbody></table></details></div>
+        <figure><svg id="relation-chart" viewBox="0 0 340 340" role="img" aria-labelledby="relation-title relation-description"><title id="relation-title">Mapa dokonale čitelných dvojic</title><desc id="relation-description">Probíhá výpočet.</desc></svg><figcaption id="relation-caption">Tmavý bod: XOR této dvojice původních buněk lze vždy určit. Diagonála se nepočítá.</figcaption></figure>
+      </div>
+    </details>
+  </section>
+
+  <section class="atlas-section" id="atlas">
+    <div class="section-heading"><div><p class="eyebrow">02 / KATALOG</p><h2>256 pravidel. Stejný svět.</h2></div><span class="tag">10 BUNĚK / 1 024 POČÁTKŮ</span></div>
+    <div class="atlas-layout"><div><p>Každé políčko je jeden lokální předpis. Tmavší barva znamená více zachované informace po 32 krocích. Kliknutím otevřete pravidlo v laboratoři.</p><div class="atlas-key"><span>0 bitů</span><span class="key-gradient" aria-hidden="true"></span><span>10 bitů</span></div><p class="atlas-fact"><strong id="bijective-count">8</strong> pravidel zachová na této délce všechny bity.</p><p class="hint">Výsledek pro délku 10 není klasifikací nekonečných automatů. Například pravidlo 150 je zde vratné, ale na délce 12 není.</p><a href="#metoda" class="text-link">Přejít k metodě <span aria-hidden="true">↘</span></a></div><div><div id="rule-grid" class="rule-grid" role="group" aria-label="Pravidla 0 až 255"></div><p class="hint">Z klávesnice: Tab vstoupí do katalogu, šipky mění pravidlo, Enter ho otevře. Číslo lze zadat i přímo v laboratoři.</p></div></div>
+  </section>
+
+  <section id="metoda" class="method-section">
+    <div class="section-heading"><div><p class="eyebrow">03 / METODA A HRANICE</p><h2>Obrázek není důkaz. Počty ano.</h2></div></div>
+    <div class="method-grid"><article><span class="method-number">01</span><h3>Všechny možnosti</h3><p>Každý počáteční řetězec je stejně pravděpodobný. Sledujeme všechny a pro každý výstup spočítáme jeho předchůdce. Žádné vzorkování ani průběžné převážení.</p><p class="formula">p(y) = počet počátků vedoucích do y / 2ⁿ</p></article><article><span class="method-number">02</span><h3>Informace, ne vzhled</h3><p>Měříme Shannonovu entropii H(Xₜ). V deterministickém systému je to zároveň množství informace o původním stavu zachované v přítomnosti. Hranaté vzory mohou uchovat víc než zdánlivý šum.</p><p class="formula">H(X₀ | Xₜ) = n − H(Xₜ)</p></article><article><span class="method-number">03</span><h3>Konečný svět</h3><p>Prstenec není nekonečná mřížka. Velikost a okraje zásadně rozhodují. Neměříme termodynamickou entropii, obecnou „složitost“ ani bezpečnost šifry.</p><p class="formula">Stejné lokální pravidlo ≠ stejná globální paměť</p></article></div>
+    <details class="sources"><summary>Odvození, ověření a primární zdroje</summary><p>Pravidlo 90 je XOR levého a pravého souseda. Na lichém prstenci po každém kladném počtu kroků zbývají právě dvě komplementární minulosti. Pravidlo 150 přidává XOR vlastní buňky; jeho vratnost při periodických okrajích závisí na dělitelnosti délky třemi.</p><p>Známé výsledky kontrolujeme vlastním výčtem a nezávislými maticemi nad GF(2). Odvození, testy a surová data jsou přiloženy vedle tohoto souboru; celá laboratoř funguje offline.</p><p>Časový výřez 32 kroků neznamená konec zapomínání. Na délce 10 pokračují pravidla 30, 86, 135 a 149 až do 46. kroku. Další přílohy zkoumají konečný přechodový graf a vliv neuniformních počátků.</p><ul><li><a href="https://content.wolfram.com/sites/13/2018/02/03-1-5.pdf">M. G. Nordahl: Formal Languages and Finite Cellular Automata (1989)</a></li><li><a href="https://www.romjist.ro/content/pdf/08-amdelrey.pdf">A. Martín del Rey: Reversibility of ECA 150 with Periodic Boundary Conditions (2013)</a></li><li><a href="math.html">Vlastní odvození a přesné definice</a></li><li><a href="prior.html">Dvě minulosti, různá jistota: experiment s priorem</a></li><li><a href="horizon.html">Proč 32 kroků není věčnost</a></li><li><a href="data/measurements.csv" download>Stáhnout všech 9 900 měřicích bodů jako CSV</a></li></ul></details>
+  </section>
+</main>
+<footer><span>ATLAS ZTRACENÝCH MINULOSTÍ</span><p>Vzniklo během hodinového autonomního experimentu · 28. listopadu 2026</p><span>VŠECHNO SE DĚJE LOKÁLNĚ.</span></footer>
+<noscript><p class="noscript">Interaktivní výpočty vyžadují JavaScript. Naměřená data jsou také v souboru data/measurements.csv a vysvětlení v MATH.md.</p></noscript>
+<script id="core-source">/*__CORE__*/</script>
+<script id="relations-source">/*__RELATIONS__*/</script>
+<script id="data-source" type="application/json">/*__DATA__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>
